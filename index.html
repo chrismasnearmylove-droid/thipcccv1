@@ -81,7 +81,7 @@
                         ĐẤU TRƯỜNG & ÔN LUYỆN PCCC & CNCH
                     </h1>
                     <p class="text-[11px] text-slate-400 font-medium">
-                        Ôn Luyện 200 Câu (Mục A-B-C-D) • 20 Đề Đủ 4 Nhóm • Đọc 45s + Trả Lời 5s
+                        Ôn Luyện 200 Câu (Mục A-B-C-D) • 20 Đề Đủ 4 Nhóm • Đọc 30s + Trả Lời 5s
                     </p>
                 </div>
             </div>
@@ -122,7 +122,7 @@
                 <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
                     Ngân hàng 200 câu hỏi chuẩn theo 4 chuyên đề lớn <strong class="text-slate-200">A, B, C, D</strong>.
                     Mỗi bộ đề trong <strong class="text-amber-400">20 bộ đề</strong> đều phân bổ đầy đủ câu hỏi của cả 4 mục A, B, C, D.
-                    Khi bắt đầu thi đấu, hệ thống đếm ngược <strong class="text-cyan-400">45s đọc câu hỏi</strong> và tự động chuyển thành <strong class="text-rose-400">5s chọn trả lời</strong>!
+                    Khi bắt đầu thi đấu, hệ thống đếm ngược <strong class="text-cyan-400">30s đọc câu hỏi</strong> và tự động chuyển thành <strong class="text-rose-400">5s chọn trả lời</strong>!
                 </p>
             </div>
 
@@ -177,7 +177,7 @@
                         </p>
                         <ul class="text-xs text-slate-300 space-y-2 pt-1">
                             <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 20 đề phân tầng: mỗi đề có đủ câu mục A, B, C, D</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-hourglass-half text-amber-400"></i> Ấn bắt đầu: <strong>45s đọc câu hỏi</strong> → tự chuyển <strong>5s trả lời</strong></li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-hourglass-half text-amber-400"></i> Ấn bắt đầu: <strong>30s đọc câu hỏi</strong> → tự chuyển <strong>5s trả lời</strong></li>
                             <li class="flex items-center gap-2"><i class="fa-solid fa-trophy text-amber-400"></i> Xếp hạng theo số câu đúng & tốc độ phản xạ trong 5s</li>
                         </ul>
                     </div>
@@ -407,7 +407,7 @@
                         <div class="flex flex-wrap items-center justify-between gap-3 bg-slate-950/70 p-3 rounded-2xl border border-slate-800">
                             <div class="flex items-center gap-2 text-xs text-slate-300">
                                 <i class="fa-solid fa-stopwatch text-amber-400"></i>
-                                <span>Nhịp thời gian mỗi câu: <strong class="text-cyan-300">45s đọc câu hỏi</strong> → tự chuyển <strong class="text-emerald-400">5s chọn trả lời</strong></span>
+                                <span>Nhịp thời gian mỗi câu: <strong class="text-cyan-300">30s đọc câu hỏi</strong> → tự chuyển <strong class="text-emerald-400">5s chọn trả lời</strong></span>
                             </div>
                             <button onclick="regenerateDecks()" class="text-xs text-slate-400 hover:text-amber-300 font-semibold flex items-center gap-1 transition">
                                 <i class="fa-solid fa-shuffle"></i> Xáo trộn lại 20 bộ đề
@@ -437,8 +437,8 @@
                 <div class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-left space-y-2 text-xs text-slate-300">
                     <div class="font-bold text-amber-400 uppercase"><i class="fa-solid fa-circle-info mr-1"></i> Luật thi đấu mới:</div>
                     <p>• Mỗi bộ đề gồm 10 câu hỏi đầy đủ cả 4 chuyên đề lớn <strong>A, B, C, D</strong>.</p>
-                    <p>• Khi Chủ phòng ấn <strong>Bắt đầu</strong> câu hỏi, đồng hồ đếm ngược <strong>45 giây đọc câu hỏi</strong> (cổng nhận đáp án chưa mở).</p>
-                    <p>• Hết 45 giây, hệ thống <strong>tự động chuyển thành 5 giây đếm ngược chọn trả lời</strong>. Chạm nhanh đáp án đúng nhất để ghi điểm tốc độ!</p>
+                    <p>• Khi Chủ phòng ấn <strong>Bắt đầu</strong> câu hỏi, đồng hồ đếm ngược <strong>30 giây đọc câu hỏi</strong> (cổng nhận đáp án chưa mở).</p>
+                    <p>• Hết 30 giây, hệ thống <strong>tự động chuyển thành 5 giây đếm ngược chọn trả lời</strong>. Chạm nhanh đáp án đúng nhất để ghi điểm tốc độ!</p>
                 </div>
             </div>
         </section>
@@ -500,25 +500,25 @@
 
             <!-- Khung hiển thị câu hỏi -->
             <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6 relative overflow-hidden">
-                <!-- Thanh lệnh dành cho Chủ phòng: Ấn bắt đầu bộ đề / câu hỏi (45s đọc + 5s trả lời) -->
+                <!-- Thanh lệnh dành cho Chủ phòng: Ấn bắt đầu bộ đề / câu hỏi (30s đọc + 5s trả lời) -->
                 <div id="host-mc-read-bar" class="bg-amber-500/15 border border-amber-500/40 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <div class="space-y-1 text-center sm:text-left">
                         <div class="text-xs font-extrabold uppercase tracking-wider text-amber-400">
                             <i class="fa-solid fa-play-circle mr-1"></i> Sẵn sàng phát lệnh câu hỏi này
                         </div>
                         <p class="text-xs sm:text-sm text-slate-200">
-                            Khi ấn <strong>Bắt đầu</strong>: hệ thống đếm ngược <strong>45 giây để đọc câu hỏi</strong>, hết 45 giây sẽ <strong>tự động chuyển thành 5 giây chọn trả lời</strong>!
+                            Khi ấn <strong>Bắt đầu</strong>: hệ thống đếm ngược <strong>30 giây để đọc câu hỏi</strong>, hết 30 giây sẽ <strong>tự động chuyển thành 5 giây chọn trả lời</strong>!
                         </p>
                     </div>
                     <button onclick="hostTriggerQuestionStart()" class="w-full sm:w-auto shrink-0 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-500 to-rose-600 hover:from-amber-400 hover:to-rose-500 text-white font-black text-sm sm:text-base shadow-xl shadow-rose-500/25 transition transform hover:scale-105 active:scale-95 inline-flex items-center justify-center gap-2">
-                        <i class="fa-solid fa-play"></i> BẮT ĐẦU (45S ĐỌC + 5S TRẢ LỜI)
+                        <i class="fa-solid fa-play"></i> BẮT ĐẦU (30S ĐỌC + 5S TRẢ LỜI)
                     </button>
                 </div>
 
-                <!-- Thanh chuyển nhanh trong lúc đang chạy 45s đọc câu hỏi -->
+                <!-- Thanh chuyển nhanh trong lúc đang chạy 30s đọc câu hỏi -->
                 <div id="host-reading45-bar" class="hidden bg-cyan-500/15 border border-cyan-500/40 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
                     <div class="text-xs sm:text-sm text-cyan-200 font-semibold text-center sm:text-left">
-                        <i class="fa-solid fa-book-open mr-1 text-cyan-400"></i> Đang trong <strong>45 giây đọc câu hỏi</strong>... Hết 45s sẽ tự động chuyển sang 5s chọn đáp án.
+                        <i class="fa-solid fa-book-open mr-1 text-cyan-400"></i> Đang trong <strong>30 giây đọc câu hỏi</strong>... Hết 30s sẽ tự động chuyển sang 5s chọn đáp án.
                     </div>
                     <button onclick="hostSkipReadingTo5s()" class="shrink-0 px-4 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white font-extrabold text-xs transition flex items-center gap-1.5">
                         <i class="fa-solid fa-forward"></i> Chuyển ngay sang 5s trả lời
@@ -542,7 +542,7 @@
                     <!-- Thanh điều khiển nhanh cho chủ phòng -->
                     <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-800/80">
                         <span id="host-status-hint" class="text-xs font-semibold text-cyan-300">
-                            <i class="fa-solid fa-circle-info mr-1"></i> Bấm "Bắt đầu" để chạy đồng hồ 45s đọc câu hỏi...
+                            <i class="fa-solid fa-circle-info mr-1"></i> Bấm "Bắt đầu" để chạy đồng hồ 30s đọc câu hỏi...
                         </span>
                         <button id="btn-host-finish-q" onclick="finishCurrentQuestion()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-bold text-slate-200 transition">
                             <i class="fa-solid fa-flag-checkered mr-1"></i> Chốt & Xem Xếp Hạng
@@ -584,7 +584,7 @@
 
                 <!-- Thông báo trạng thái từng giai đoạn -->
                 <div id="player-tap-banner" class="px-4 py-2.5 rounded-xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-200 text-xs font-bold text-center">
-                    <i class="fa-solid fa-headphones mr-1"></i> Chờ Chủ phòng bấm Bắt đầu để đếm ngược 45s đọc câu hỏi...
+                    <i class="fa-solid fa-headphones mr-1"></i> Chờ Chủ phòng bấm Bắt đầu để đếm ngược 30s đọc câu hỏi...
                 </div>
 
                 <!-- 4 Nút đáp án cảm ứng lớn -->
@@ -2326,12 +2326,12 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
     let myPlayerName = '';
 
     // Trạng thái Trận Đấu (Host quản lý & đồng bộ xuống Player)
-    // Giai đoạn câu hỏi: 'idle' | 'mcReading' (chờ bấm bắt đầu) | 'reading45' (đang đếm 45s đọc đề) | 'answering5' (tự chuyển sang 5s chọn trả lời) | 'leaderboard'
+    // Giai đoạn câu hỏi: 'idle' | 'mcReading' (chờ bấm bắt đầu) | 'reading45' (đang đếm 30s đọc đề) | 'answering5' (tự chuyển sang 5s chọn trả lời) | 'leaderboard'
     let matchState = {
         phase: 'idle',
         deckIndex: 0,
         questionIndex: 0,
-        readingTimeLeft: 45,
+        readingTimeLeft: 30,
         answerWindowStartMs: 0,
         players: {}
     };
@@ -2339,61 +2339,75 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
     // Biến cục bộ cho Player khi thi đấu
     let playerCurrentQ = null;
     let playerPhase = 'idle';      // 'mcReading' | 'reading45' | 'answering5' | 'leaderboard'
-    let playerReadingLeft = 45;
+    let playerReadingLeft = 30;
     let playerLocalOpenMs = 0;
     let playerChosenOption = null;
     let playerReactionMs = null;
 
-    // Bộ đếm thời gian & âm thanh
-    let timerInterval = null;
-    let aiTimeouts = [];
+    /**
+     * ============================================================================
+     * PHẦN 3: ÂM THANH TỔNG HỢP WEB AUDIO API (KHÔNG CẦN FILE ÂM THANH NGOÀI)
+     * ============================================================================
+     */
     let audioCtx = null;
-
-    // ==================== HỆ THỐNG ÂM THANH (WEB AUDIO API) ====================
-    function playTone(freq, duration = 0.12, type = 'sine', vol = 0.15) {
+    function playTone(freq = 440, duration = 0.12, type = 'sine', volume = 0.15) {
         try {
-            if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                if (AudioContextClass) audioCtx = new AudioContextClass();
+            }
+            if (!audioCtx) return;
             if (audioCtx.state === 'suspended') audioCtx.resume();
+
             const osc = audioCtx.createOscillator();
             const gain = audioCtx.createGain();
             osc.type = type;
             osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
-            gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+            gain.gain.setValueAtTime(volume, audioCtx.currentTime);
             gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+
             osc.connect(gain);
             gain.connect(audioCtx.destination);
             osc.start();
             osc.stop(audioCtx.currentTime + duration);
-        } catch (e) {}
+        } catch (e) {
+            // Bỏ qua nếu trình duyệt chặn tự động phát âm thanh
+        }
     }
 
-    // ==================== PHÂN TÍCH NGÂN HÀNG CÂU HỎI & CHIA 20 BỘ ĐỀ ĐỦ 4 NHÓM A, B, C, D ====================
-    function parseQuestionsFromText(rawText) {
-        const lines = rawText.split(/\r?\n/);
-        const questions = [];
-        let current = null;
+    /**
+     * ============================================================================
+     * PHẦN 4: PHÂN TÍCH NGÂN HÀNG 200 CÂU HỎI & CHIA 20 BỘ ĐỀ PHÂN TẦNG A-B-C-D
+     * ============================================================================
+     */
+    function parseBankFromRawText(rawText) {
+        const lines = rawText.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        const parsed = [];
         let currentGroup = 'A';
+        let currentQ = null;
 
-        for (let rawLine of lines) {
-            const line = rawLine.trim();
-            if (!line) continue;
-
-            // Nhận diện tiêu đề nhóm lớn A., B., C., D.
-            const groupHeaderMatch = line.match(/^([A-D])\.\s*(NHÓM VẤN ĐỀ.+)$/i);
+        for (const line of lines) {
+            // Nhận diện tiêu đề nhóm A., B., C., D.
+            const groupHeaderMatch = line.match(/^([A-D])\.\s*(NHÓM\s+VẤN\s+ĐỀ|PHẦN|MỤC|CHUYÊN\s+ĐỀ)/i);
             if (groupHeaderMatch) {
                 currentGroup = groupHeaderMatch[1].toUpperCase();
                 continue;
             }
 
-            // Nhận diện dòng bắt đầu câu hỏi: "Câu 1: ..."
-            const qMatch = line.match(/^Câu\s+(\d+)\s*[:.]\s*(.+)$/i);
-            if (qMatch) {
-                if (current && current.options.length >= 2 && current.answer >= 0) {
-                    questions.push(current);
+            // Nhận diện dòng bắt đầu Câu hỏi: "Câu 1: ..." hoặc "1. ..."
+            const qMatch = line.match(/^(?:Câu\s*)?(\d+)\s*[:.)]\s*(.+)$/i);
+            if (qMatch && !/^[A-D]\s*[:.)]/i.test(line)) {
+                if (currentQ && currentQ.options.length === 4 && currentQ.answer >= 0) {
+                    parsed.push(currentQ);
                 }
-                current = {
-                    id: parseInt(qMatch[1], 10) || (questions.length + 1),
-                    group: currentGroup,
+                const qNum = parseInt(qMatch[1], 10);
+                // Tự suy luận nhóm chuẩn nếu không có tiêu đề nhóm rõ ràng trong file 200 câu
+                let inferredGroup = currentGroup;
+                if (qNum >= 1 && qNum <= 142 && currentGroup === 'A') inferredGroup = 'A';
+                currentQ = {
+                    id: parsed.length + 1,
+                    origNum: qNum,
+                    group: inferredGroup,
                     question: qMatch[2].trim(),
                     options: [],
                     answer: -1,
@@ -2402,43 +2416,48 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
                 continue;
             }
 
-            if (!current) continue;
+            if (!currentQ) continue;
 
-            // Nhận diện đáp án: "Đáp án B. Căn cứ: ..."
-            const ansMatch = line.match(/^Đáp\s*án\s*([A-D])(?:\s*[.:]\s*(.*))?$/i);
+            // Nhận diện phương án A., B., C., D.
+            const optMatch = line.match(/^([A-D])\s*[:.)]\s*(.+)$/i);
+            if (optMatch && currentQ.options.length < 4 && !/^Đáp\s*án/i.test(line)) {
+                const idx = ['A', 'B', 'C', 'D'].indexOf(optMatch[1].toUpperCase());
+                currentQ.options[idx] = optMatch[2].trim();
+                continue;
+            }
+
+            // Nhận diện dòng Đáp án & Căn cứ pháp lý
+            const ansMatch = line.match(/^Đáp\s*án\s*[:.]?\s*([A-D])(?:\s*[.,;:-]\s*(.*))?$/i);
             if (ansMatch) {
-                const letter = ansMatch[1].toUpperCase();
-                current.answer = ['A', 'B', 'C', 'D'].indexOf(letter);
-                if (ansMatch[2]) {
-                    current.basis = ansMatch[2].trim();
-                }
+                currentQ.answer = ['A', 'B', 'C', 'D'].indexOf(ansMatch[1].toUpperCase());
+                currentQ.basis = (ansMatch[2] || '').trim();
                 continue;
             }
 
-            // Nhận diện phương án A. B. C. D.
-            const optMatch = line.match(/^([A-D])\.\s*(.+)$/);
-            if (optMatch && current.options.length < 4 && current.answer === -1) {
-                current.options.push(optMatch[2].trim());
-                continue;
-            }
-
-            // Nối tiếp nội dung nếu câu hỏi/phương án xuống dòng
-            if (current.options.length === 0) {
-                current.question += ' ' + line;
-            } else if (current.answer === -1) {
-                current.options[current.options.length - 1] += ' ' + line;
+            // Nối thêm dòng nếu câu hỏi hoặc phương án xuống dòng
+            if (currentQ.options.length === 0) {
+                currentQ.question += ' ' + line;
+            } else if (currentQ.answer === -1) {
+                const lastIdx = currentQ.options.length - 1;
+                currentQ.options[lastIdx] += ' ' + line;
+            } else if (line) {
+                currentQ.basis = (currentQ.basis ? currentQ.basis + ' ' : '') + line;
             }
         }
 
-        if (current && current.options.length >= 2 && current.answer >= 0) {
-            questions.push(current);
+        if (currentQ && currentQ.options.length === 4 && currentQ.answer >= 0) {
+            parsed.push(currentQ);
         }
 
-        return questions;
+        return parsed.map((item, idx) => ({
+            ...item,
+            id: idx + 1,
+            group: ['A', 'B', 'C', 'D'].includes(item.group) ? item.group : 'A'
+        }));
     }
 
     function shuffleArray(arr) {
-        const copy = [...arr];
+        const copy = arr.slice();
         for (let i = copy.length - 1; i > 0; i--) {
             const j = Math.floor(Math.random() * (i + 1));
             [copy[i], copy[j]] = [copy[j], copy[i]];
@@ -2448,67 +2467,118 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
 
     /**
      * Thuật toán chia 20 bộ đề phân tầng (Stratified Sampling):
-     * Đảm bảo MỖI BỘ ĐỀ (10 câu) LUÔN CÓ ĐẦY ĐỦ CÂU HỎI CỦA CẢ 4 NHÓM A, B, C, D
-     * (Cụ thể với 200 câu chuẩn: 6 câu Nhóm A + 2 câu Nhóm B + 1 câu Nhóm C + 1 câu Nhóm D = 10 câu/đề)
+     * Đảm bảo MỖI BỘ ĐỀ (10 câu) luôn có đủ câu hỏi của cả 4 mục A, B, C, D
+     * (Chuẩn: 6 câu mục A + 2 câu mục B + 1 câu mục C + 1 câu mục D = 10 câu/đề)
      */
-    function buildTwentyDecks(bank) {
-        const TOTAL_DECKS = 20;
-        const QUESTIONS_PER_DECK = 10;
+    function buildTwentyStratifiedDecks(bank) {
+        const totalDecks = 20;
+        const questionsPerDeck = 10;
 
-        const groups = {
-            A: bank.filter(q => q.group === 'A'),
-            B: bank.filter(q => q.group === 'B'),
-            C: bank.filter(q => q.group === 'C'),
-            D: bank.filter(q => q.group === 'D')
+        const pools = {
+            A: shuffleArray(bank.filter(q => q.group === 'A')),
+            B: shuffleArray(bank.filter(q => q.group === 'B')),
+            C: shuffleArray(bank.filter(q => q.group === 'C')),
+            D: shuffleArray(bank.filter(q => q.group === 'D'))
         };
 
-        const hasAll4Groups = groups.A.length > 0 && groups.B.length > 0 && groups.C.length > 0 && groups.D.length > 0;
+        const nonEmptyGroups = ['A', 'B', 'C', 'D'].filter(g => pools[g].length > 0);
 
-        // Nếu đủ 4 nhóm A, B, C, D -> chia phân tầng chuẩn 6A + 2B + 1C + 1D cho mỗi bộ đề
-        if (hasAll4Groups) {
-            const pools = {
-                A: shuffleArray(groups.A),
-                B: shuffleArray(groups.B),
-                C: shuffleArray(groups.C),
-                D: shuffleArray(groups.D)
-            };
-            const cursors = { A: 0, B: 0, C: 0, D: 0 };
-
-            const drawFromGroup = (gKey, count) => {
-                const picked = [];
-                for (let k = 0; k < count; k++) {
-                    if (cursors[gKey] >= pools[gKey].length) {
-                        pools[gKey] = shuffleArray(groups[gKey]);
-                        cursors[gKey] = 0;
-                    }
-                    picked.push(pools[gKey][cursors[gKey]++]);
-                }
-                return picked;
-            };
-
+        // Nếu ngân hàng không phân nhóm (chỉ có 1 nhóm), chia đều ngẫu nhiên
+        if (nonEmptyGroups.length <= 1) {
+            const shuffled = shuffleArray(bank);
             const decks = [];
-            for (let d = 0; d < TOTAL_DECKS; d++) {
-                // Lấy đúng tỷ lệ 6 câu A, 2 câu B, 1 câu C, 1 câu D (tổng 10 câu)
-                const partA = drawFromGroup('A', 6);
-                const partB = drawFromGroup('B', 2);
-                const partC = drawFromGroup('C', 1);
-                const partD = drawFromGroup('D', 1);
-                // Sắp xếp theo trình tự chuyên đề A -> B -> C -> D (hoặc giữ thứ tự logic)
-                decks.push([...partA, ...partB, ...partC, ...partD]);
+            for (let d = 0; d < totalDecks; d++) {
+                const deckQs = [];
+                for (let i = 0; i < questionsPerDeck; i++) {
+                    deckQs.push(shuffled[(d * questionsPerDeck + i) % shuffled.length]);
+                }
+                decks.push(deckQs);
             }
             return decks;
         }
 
-        // Trường hợp ngân hàng tùy chỉnh không có đủ 4 nhãn A, B, C, D -> chia đều không trùng lặp
-        let pool = [];
-        while (pool.length < TOTAL_DECKS * QUESTIONS_PER_DECK) {
-            pool = pool.concat(shuffleArray(bank));
+        // Xác định chỉ tiêu từng nhóm trong mỗi đề 10 câu (đảm bảo mỗi nhóm có mặt >= 1 câu)
+        const quotas = { A: 0, B: 0, C: 0, D: 0 };
+        if (pools.A.length > 0 && pools.B.length > 0 && pools.C.length > 0 && pools.D.length > 0) {
+            quotas.A = 6;
+            quotas.B = 2;
+            quotas.C = 1;
+            quotas.D = 1;
+        } else {
+            let remaining = questionsPerDeck;
+            nonEmptyGroups.forEach(g => { quotas[g] = 1; remaining -= 1; });
+            while (remaining > 0) {
+                for (const g of nonEmptyGroups) {
+                    if (remaining <= 0) break;
+                    quotas[g] += 1;
+                    remaining -= 1;
+                }
+            }
         }
+
+        const cursors = { A: 0, B: 0, C: 0, D: 0 };
+        const takeFromGroup = (g) => {
+            if (pools[g].length === 0) return null;
+            if (cursors[g] >= pools[g].length) {
+                pools[g] = shuffleArray(pools[g]);
+                cursors[g] = 0;
+            }
+            const item = pools[g][cursors[g]];
+            cursors[g] += 1;
+            return item;
+        };
+
         const decks = [];
-        for (let d = 0; d < TOTAL_DECKS; d++) {
-            decks.push(pool.slice(d * QUESTIONS_PER_DECK, (d + 1) * QUESTIONS_PER_DECK));
+        for (let d = 0; d < totalDecks; d++) {
+            const deckQuestions = [];
+            const usedIds = new Set();
+
+            for (const g of ['A', 'B', 'C', 'D']) {
+                for (let k = 0; k < quotas[g]; k++) {
+                    let candidate = takeFromGroup(g);
+                    let guard = 0;
+                    while (candidate && usedIds.has(candidate.id) && guard < 30) {
+                        candidate = takeFromGroup(g);
+                        guard++;
+                    }
+                    if (candidate) {
+                        usedIds.add(candidate.id);
+                        deckQuestions.push(candidate);
+                    }
+                }
+            }
+
+            // Bổ sung nếu thiếu cho đủ 10 câu
+            while (deckQuestions.length < questionsPerDeck && bank.length > 0) {
+                const extra = bank[Math.floor(Math.random() * bank.length)];
+                if (!usedIds.has(extra.id) || usedIds.size >= bank.length) {
+                    usedIds.add(extra.id);
+                    deckQuestions.push(extra);
+                }
+            }
+
+            // Sắp xếp theo thứ tự chuyên đề A -> B -> C -> D trong đề
+            const orderMap = { A: 1, B: 2, C: 3, D: 4 };
+            deckQuestions.sort((x, y) => (orderMap[x.group] || 9) - (orderMap[y.group] || 9));
+            decks.push(deckQuestions);
         }
+
         return decks;
+    }
+
+    function updateBankStatusBadges() {
+        const countA = questionBank.filter(q => q.group === 'A').length;
+        const countB = questionBank.filter(q => q.group === 'B').length;
+        const countC = questionBank.filter(q => q.group === 'C').length;
+        const countD = questionBank.filter(q => q.group === 'D').length;
+
+        const badge = document.getElementById('badge-bank-count');
+        if (badge) badge.textContent = `${questionBank.length} câu`;
+
+        const modalStatus = document.getElementById('modal-bank-status');
+        if (modalStatus) {
+            modalStatus.textContent = `${questionBank.length} câu hỏi (Nhóm A: ${countA}, B: ${countB}, C: ${countC}, D: ${countD})`;
+        }
     }
 
     function loadQuestionBank() {
@@ -2520,410 +2590,85 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
                     questionBank = parsed;
                 }
             }
-        } catch (e) {}
-
-        if (questionBank.length === 0) {
-            questionBank = parseQuestionsFromText(RAW_200_QUESTIONS_TEXT);
-        }
-
-        // Nạp tiến độ ôn luyện đã lưu
-        try {
-            const savedPractice = localStorage.getItem(PRACTICE_STORAGE_KEY);
-            if (savedPractice) {
-                practiceAnswers = JSON.parse(savedPractice) || {};
-            }
         } catch (e) {
-            practiceAnswers = {};
+            questionBank = [];
         }
 
-        twentyDecks = buildTwentyDecks(questionBank);
-        updateBankBadges();
-    }
+        if (!questionBank || questionBank.length < 10) {
+            questionBank = parseBankFromRawText(RAW_200_QUESTIONS_TEXT);
+        }
 
-    function updateBankBadges() {
-        const countA = questionBank.filter(q => q.group === 'A').length;
-        const countB = questionBank.filter(q => q.group === 'B').length;
-        const countC = questionBank.filter(q => q.group === 'C').length;
-        const countD = questionBank.filter(q => q.group === 'D').length;
-
-        document.getElementById('badge-bank-count').textContent = `${questionBank.length} câu`;
-        document.getElementById('modal-bank-status').textContent =
-            `${questionBank.length} câu hỏi (Nhóm A: ${countA}, B: ${countB}, C: ${countC}, D: ${countD})`;
+        twentyDecks = buildTwentyStratifiedDecks(questionBank);
+        updateBankStatusBadges();
     }
 
     function regenerateDecks() {
-        twentyDecks = buildTwentyDecks(questionBank);
+        twentyDecks = buildTwentyStratifiedDecks(questionBank);
         renderDeckSelectorGrid();
-        showToast('Đã xáo trộn lại 20 bộ đề (mỗi đề đủ 4 nhóm A, B, C, D)!', 'success');
+        showToast('Đã xáo trộn lại 20 bộ đề (mỗi đề đều đủ 4 nhóm A, B, C, D)!', 'success');
     }
 
-    // ==================== QUẢN LÝ NGÂN HÀNG CÂU HỎI TÙY CHỈNH ====================
-    function openBankModal() {
-        document.getElementById('modal-bank').classList.remove('hidden');
-    }
+    /**
+     * ============================================================================
+     * PHẦN 5: QUẢN LÝ ĐIỀU HƯỚNG GIAO DIỆN & THÔNG BÁO TOAST
+     * ============================================================================
+     */
+    const ALL_VIEWS = [
+        'view-landing',
+        'view-practice',
+        'view-host-lobby',
+        'view-player-lobby',
+        'view-player-wheel',
+        'view-host-game',
+        'view-player-game',
+        'view-leaderboard'
+    ];
 
-    function handleImportBankFile(event) {
-        const file = event.target.files[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = (e) => {
-            document.getElementById('textarea-bank-import').value = e.target.result;
-            showToast('Đã tải nội dung tệp vào khung nhập. Bấm "Áp Dụng" để lưu.', 'info');
-        };
-        reader.readAsText(file, 'UTF-8');
-    }
-
-    function parseAndSaveCustomBank() {
-        const raw = document.getElementById('textarea-bank-import').value.trim();
-        if (!raw) {
-            showToast('Vui lòng dán nội dung câu hỏi trước khi áp dụng!', 'error');
-            return;
-        }
-        let parsed = [];
-        if (raw.startsWith('[')) {
-            try {
-                const jsonArr = JSON.parse(raw);
-                parsed = jsonArr.filter(item => item.question && Array.isArray(item.options) && item.options.length >= 2 && typeof item.answer === 'number')
-                    .map((item, idx) => ({
-                        id: item.id || (idx + 1),
-                        group: ['A', 'B', 'C', 'D'].includes(item.group) ? item.group : 'A',
-                        question: item.question,
-                        options: item.options,
-                        answer: item.answer,
-                        basis: item.basis || ''
-                    }));
-            } catch (e) {
-                showToast('Định dạng JSON không hợp lệ!', 'error');
-                return;
-            }
-        } else {
-            parsed = parseQuestionsFromText(raw);
-        }
-
-        if (parsed.length < 10) {
-            showToast(`Chỉ nhận diện được ${parsed.length} câu hỏi hợp lệ. Cần tối thiểu 10 câu!`, 'error');
-            return;
-        }
-
-        questionBank = parsed;
-        localStorage.setItem(BANK_STORAGE_KEY, JSON.stringify(questionBank));
-        twentyDecks = buildTwentyDecks(questionBank);
-        updateBankBadges();
-        if (appRole === 'host') renderDeckSelectorGrid();
-        document.getElementById('modal-bank').classList.add('hidden');
-        showToast(`Đã nạp thành công ${questionBank.length} câu hỏi và chia 20 bộ đề!`, 'success');
-    }
-
-    function resetDefault200Bank() {
-        localStorage.removeItem(BANK_STORAGE_KEY);
-        questionBank = parseQuestionsFromText(RAW_200_QUESTIONS_TEXT);
-        twentyDecks = buildTwentyDecks(questionBank);
-        updateBankBadges();
-        if (appRole === 'host') renderDeckSelectorGrid();
-        showToast('Đã khôi phục ngân hàng 200 câu hỏi chuẩn (Nhóm A, B, C, D)!', 'success');
-    }
-
-    // ==================== CHẾ ĐỘ ÔN LUYỆN (TỰ TRẢ LỜI 200 CÂU HỎI) ====================
-    function openPracticeMode(initialFilter = 'ALL') {
-        appRole = 'practice';
-        practiceFilter = initialFilter;
-        showView('view-practice');
-        rebuildPracticeList(true);
-    }
-
-    function setPracticeFilter(filterKey) {
-        practiceFilter = filterKey;
-        rebuildPracticeList(true);
-    }
-
-    function togglePracticeShuffle() {
-        practiceShuffle = !practiceShuffle;
-        const btn = document.getElementById('btn-practice-shuffle');
-        btn.innerHTML = practiceShuffle
-            ? `<i class="fa-solid fa-shuffle text-amber-400"></i> <span>Đang xáo trộn</span>`
-            : `<i class="fa-solid fa-list-ol text-cyan-400"></i> <span>Thứ tự gốc</span>`;
-        rebuildPracticeList(true);
-    }
-
-    function resetPracticeProgress() {
-        practiceAnswers = {};
-        localStorage.removeItem(PRACTICE_STORAGE_KEY);
-        rebuildPracticeList(true);
-        showToast('Đã đặt lại toàn bộ kết quả ôn luyện về ban đầu!', 'info');
-    }
-
-    function rebuildPracticeList(resetCursor = false) {
-        let filtered = [];
-        if (practiceFilter === 'ALL') {
-            filtered = [...questionBank];
-        } else if (['A', 'B', 'C', 'D'].includes(practiceFilter)) {
-            filtered = questionBank.filter(q => q.group === practiceFilter);
-        } else if (practiceFilter === 'WRONG') {
-            filtered = questionBank.filter(q => practiceAnswers[q.id] !== undefined && practiceAnswers[q.id] !== q.answer);
-        }
-
-        if (practiceShuffle) {
-            filtered = shuffleArray(filtered);
-        }
-
-        practiceList = filtered;
-        if (resetCursor || practiceCursor >= practiceList.length) {
-            practiceCursor = 0;
-        }
-
-        renderPracticeTabs();
-        renderPracticeQuestion();
-        renderPracticeGridMap();
-        updatePracticeStatsHeader();
-    }
-
-    function updatePracticeStatsHeader() {
-        const total = questionBank.length;
-        let answeredCount = 0;
-        let correctCount = 0;
-        let wrongCount = 0;
-
-        questionBank.forEach(q => {
-            if (practiceAnswers[q.id] !== undefined) {
-                answeredCount++;
-                if (practiceAnswers[q.id] === q.answer) correctCount++;
-                else wrongCount++;
-            }
-        });
-
-        document.getElementById('practice-progress-text').textContent =
-            `Đã làm: ${answeredCount}/${total} • Đúng: ${correctCount} • Sai: ${wrongCount}`;
-    }
-
-    function renderPracticeTabs() {
-        const countAll = questionBank.length;
-        const countA = questionBank.filter(q => q.group === 'A').length;
-        const countB = questionBank.filter(q => q.group === 'B').length;
-        const countC = questionBank.filter(q => q.group === 'C').length;
-        const countD = questionBank.filter(q => q.group === 'D').length;
-        const countWrong = questionBank.filter(q => practiceAnswers[q.id] !== undefined && practiceAnswers[q.id] !== q.answer).length;
-
-        const tabs = [
-            { key: 'ALL', label: `Tất cả (${countAll})` },
-            { key: 'A', label: `Mục A • Kiểm tra (${countA})` },
-            { key: 'B', label: `Mục B • Tuyên truyền (${countB})` },
-            { key: 'C', label: `Mục C • Xử phạt (${countC})` },
-            { key: 'D', label: `Mục D • Giải quyết cháy (${countD})` },
-            { key: 'WRONG', label: `Câu làm sai (${countWrong})` }
-        ];
-
-        const container = document.getElementById('practice-filter-tabs');
-        container.innerHTML = tabs.map(t => {
-            const active = practiceFilter === t.key;
-            return `
-                <button onclick="setPracticeFilter('${t.key}')"
-                    class="px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${active
-                        ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20'
-                        : 'bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700'}">
-                    ${t.label}
-                </button>
-            `;
-        }).join('');
-    }
-
-    function renderPracticeQuestion() {
-        const qTextEl = document.getElementById('practice-q-text');
-        const optionsEl = document.getElementById('practice-options-list');
-        const expBox = document.getElementById('practice-explanation-box');
-
-        if (practiceList.length === 0) {
-            document.getElementById('practice-q-counter').textContent = '0 / 0';
-            document.getElementById('practice-group-badge').textContent = 'Trống';
-            document.getElementById('practice-orig-id').textContent = '';
-            qTextEl.textContent = practiceFilter === 'WRONG'
-                ? 'Tuyệt vời! Bạn hiện chưa có câu trả lời sai nào trong danh sách ôn lại.'
-                : 'Không có câu hỏi nào trong mục này.';
-            optionsEl.innerHTML = '';
-            expBox.classList.add('hidden');
-            return;
-        }
-
-        const q = practiceList[practiceCursor];
-        const grpMeta = GROUP_METADATA[q.group] || GROUP_METADATA['A'];
-        const chosen = practiceAnswers[q.id];
-        const isAnswered = chosen !== undefined;
-
-        document.getElementById('practice-q-counter').textContent = `Câu ${practiceCursor + 1} / ${practiceList.length}`;
-        const grpBadge = document.getElementById('practice-group-badge');
-        grpBadge.textContent = grpMeta.shortName;
-        grpBadge.className = `px-3 py-1 rounded-xl border font-bold text-xs ${grpMeta.badgeClass}`;
-        document.getElementById('practice-orig-id').textContent = `Câu gốc #${q.id}`;
-        qTextEl.textContent = q.question;
-
-        const letters = ['A', 'B', 'C', 'D'];
-        optionsEl.innerHTML = q.options.map((opt, idx) => {
-            let styleClass = 'bg-slate-950/90 hover:bg-slate-900 border-slate-700 text-slate-100';
-            let iconHtml = `<span class="w-8 h-8 rounded-xl bg-slate-800 text-slate-300 font-black flex items-center justify-center shrink-0 text-sm">${letters[idx]}</span>`;
-
-            if (isAnswered) {
-                if (idx === q.answer) {
-                    styleClass = 'bg-emerald-500/20 border-emerald-400 text-white shadow-lg shadow-emerald-500/10';
-                    iconHtml = `<span class="w-8 h-8 rounded-xl bg-emerald-500 text-slate-950 font-black flex items-center justify-center shrink-0 text-sm"><i class="fa-solid fa-check"></i></span>`;
-                } else if (idx === chosen) {
-                    styleClass = 'bg-rose-500/20 border-rose-400 text-rose-100';
-                    iconHtml = `<span class="w-8 h-8 rounded-xl bg-rose-500 text-white font-black flex items-center justify-center shrink-0 text-sm"><i class="fa-solid fa-xmark"></i></span>`;
-                } else {
-                    styleClass = 'bg-slate-950/50 border-slate-800/80 text-slate-400 opacity-75';
-                }
-            }
-
-            return `
-                <button onclick="selectPracticeOption(${idx})"
-                    class="option-btn w-full p-4 rounded-2xl border-2 text-left flex items-center gap-3.5 ${styleClass}">
-                    ${iconHtml}
-                    <span class="text-sm sm:text-base font-semibold leading-snug">${escapeHtml(opt)}</span>
-                </button>
-            `;
-        }).join('');
-
-        // Hiển thị giải thích & căn cứ pháp lý sau khi chọn
-        if (isAnswered) {
-            const isRight = chosen === q.answer;
-            expBox.classList.remove('hidden', 'bg-emerald-500/15', 'border-emerald-500/40', 'bg-rose-500/15', 'border-rose-500/40');
-            if (isRight) {
-                expBox.classList.add('bg-emerald-500/15', 'border-emerald-500/40');
-                document.getElementById('practice-result-heading').innerHTML =
-                    `<span class="text-emerald-300"><i class="fa-solid fa-circle-check mr-1"></i> CHÍNH XÁC! Đáp án đúng là ${letters[q.answer]}.</span>`;
-            } else {
-                expBox.classList.add('bg-rose-500/15', 'border-rose-500/40');
-                document.getElementById('practice-result-heading').innerHTML =
-                    `<span class="text-rose-300"><i class="fa-solid fa-circle-xmark mr-1"></i> CHƯA CHÍNH XÁC! Bạn chọn ${letters[chosen]} — Đáp án đúng là ${letters[q.answer]}.</span>`;
-            }
-            document.getElementById('practice-basis-text').textContent =
-                q.basis ? q.basis : `Thuộc chuyên đề: ${grpMeta.fullTitle}`;
-        } else {
-            expBox.classList.add('hidden');
-        }
-
-        document.getElementById('btn-practice-prev').disabled = practiceCursor <= 0;
-        document.getElementById('btn-practice-next').disabled = practiceCursor >= practiceList.length - 1;
-    }
-
-    function selectPracticeOption(optIdx) {
-        if (practiceList.length === 0) return;
-        const q = practiceList[practiceCursor];
-        practiceAnswers[q.id] = optIdx;
-        try {
-            localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceAnswers));
-        } catch (e) {}
-
-        if (optIdx === q.answer) playTone(880, 0.14, 'triangle', 0.16);
-        else playTone(220, 0.2, 'sawtooth', 0.14);
-
-        renderPracticeQuestion();
-        renderPracticeGridMap();
-        renderPracticeTabs();
-        updatePracticeStatsHeader();
-    }
-
-    function navigatePractice(delta) {
-        const next = practiceCursor + delta;
-        if (next >= 0 && next < practiceList.length) {
-            practiceCursor = next;
-            renderPracticeQuestion();
-            renderPracticeGridMap();
-        }
-    }
-
-    function jumpToPracticeIndex(idx) {
-        if (idx >= 0 && idx < practiceList.length) {
-            practiceCursor = idx;
-            renderPracticeQuestion();
-            renderPracticeGridMap();
-        }
-    }
-
-    function jumpToNextUnansweredPractice() {
-        if (practiceList.length === 0) return;
-        for (let offset = 1; offset <= practiceList.length; offset++) {
-            const idx = (practiceCursor + offset) % practiceList.length;
-            if (practiceAnswers[practiceList[idx].id] === undefined) {
-                jumpToPracticeIndex(idx);
-                return;
-            }
-        }
-        showToast('Bạn đã trả lời tất cả câu hỏi trong danh sách hiện tại!', 'success');
-    }
-
-    function renderPracticeGridMap() {
-        const grid = document.getElementById('practice-grid-map');
-        grid.innerHTML = practiceList.map((q, idx) => {
-            const ans = practiceAnswers[q.id];
-            const isCurrent = idx === practiceCursor;
-            let colorCls = 'bg-slate-800/90 text-slate-300 border-slate-700';
-            if (ans !== undefined) {
-                colorCls = ans === q.answer
-                    ? 'bg-emerald-600/85 text-white border-emerald-400'
-                    : 'bg-rose-600/85 text-white border-rose-400';
-            }
-            const ringCls = isCurrent ? 'ring-2 ring-amber-400 scale-105 z-10' : '';
-            return `
-                <button onclick="jumpToPracticeIndex(${idx})"
-                    title="Câu gốc #${q.id} (Nhóm ${q.group})"
-                    class="h-8 rounded-lg border text-xs font-mono-num font-bold transition ${colorCls} ${ringCls}">
-                    ${q.id}
-                </button>
-            `;
-        }).join('');
-    }
-
-    // ==================== ĐIỀU HƯỚNG MÀN HÌNH & TIỆN ÍCH ====================
     function showView(viewId) {
-        const views = [
-            'view-landing',
-            'view-practice',
-            'view-host-lobby',
-            'view-player-lobby',
-            'view-player-wheel',
-            'view-host-game',
-            'view-player-game',
-            'view-leaderboard'
-        ];
-        views.forEach(id => {
+        ALL_VIEWS.forEach(id => {
             const el = document.getElementById(id);
-            if (el) el.classList.add('hidden');
+            if (el) el.classList.toggle('hidden', id !== viewId);
         });
-        const target = document.getElementById(viewId);
-        if (target) target.classList.remove('hidden');
-
-        const homeBtn = document.getElementById('btn-home-nav');
-        if (viewId === 'view-landing') homeBtn.classList.add('hidden');
-        else homeBtn.classList.remove('hidden');
+        const homeNavBtn = document.getElementById('btn-home-nav');
+        if (homeNavBtn) {
+            homeNavBtn.classList.toggle('hidden', viewId === 'view-landing');
+        }
     }
 
-    function showToast(msg, type = 'info') {
+    function showToast(message, type = 'info') {
         const container = document.getElementById('toast-container');
-        const colors = {
-            info: 'bg-slate-800 border-cyan-500/50 text-cyan-200',
-            success: 'bg-emerald-950/95 border-emerald-500/60 text-emerald-200',
-            error: 'bg-rose-950/95 border-rose-500/60 text-rose-200',
-            warn: 'bg-amber-950/95 border-amber-500/60 text-amber-200'
-        };
-        const el = document.createElement('div');
-        el.className = `pointer-events-auto px-4 py-3 rounded-2xl border shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2.5 transition-all duration-300 ${colors[type] || colors.info}`;
-        el.innerHTML = `<i class="fa-solid fa-bell"></i><span>${escapeHtml(msg)}</span>`;
-        container.appendChild(el);
-        setTimeout(() => {
-            el.style.opacity = '0';
-            setTimeout(() => el.remove(), 300);
-        }, 3500);
-    }
+        if (!container) return;
 
-    function escapeHtml(str) {
-        return String(str)
-            .replace(/&/g, '&amp;')
-            .replace(/</g, '&lt;')
-            .replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;');
+        const styles = {
+            info: 'bg-slate-900/95 border-cyan-500/50 text-cyan-200',
+            success: 'bg-slate-900/95 border-emerald-500/50 text-emerald-200',
+            warning: 'bg-slate-900/95 border-amber-500/50 text-amber-200',
+            error: 'bg-slate-900/95 border-rose-500/50 text-rose-200'
+        };
+        const icons = {
+            info: 'fa-circle-info text-cyan-400',
+            success: 'fa-circle-check text-emerald-400',
+            warning: 'fa-triangle-exclamation text-amber-400',
+            error: 'fa-circle-xmark text-rose-400'
+        };
+
+        const toast = document.createElement('div');
+        toast.className = `pointer-events-auto p-3.5 rounded-2xl border shadow-xl backdrop-blur-md text-xs font-semibold flex items-center gap-2.5 transition-all duration-300 ${styles[type] || styles.info}`;
+        toast.innerHTML = `<i class="fa-solid ${icons[type] || icons.info} text-base shrink-0"></i><span>${message}</span>`;
+        container.appendChild(toast);
+
+        setTimeout(() => {
+            toast.style.opacity = '0';
+            toast.style.transform = 'translateX(16px)';
+            setTimeout(() => toast.remove(), 300);
+        }, 3200);
     }
 
     function confirmReturnHome() {
-        if (appRole === 'none') return;
+        if (appRole === 'none') {
+            showView('view-landing');
+            return;
+        }
         document.getElementById('modal-confirm-exit').classList.remove('hidden');
     }
 
@@ -2941,21 +2686,394 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
         showView('view-landing');
     }
 
-    function clearTimersAndAI() {
-        if (timerInterval) {
-            clearInterval(timerInterval);
-            timerInterval = null;
+    /**
+     * ============================================================================
+     * PHẦN 6: CHẾ ĐỘ ÔN LUYỆN (TỰ TRẢ LỜI 200 CÂU HỎI THEO NHÓM A-B-C-D)
+     * ============================================================================
+     */
+    function loadPracticeAnswers() {
+        try {
+            const raw = localStorage.getItem(PRACTICE_STORAGE_KEY);
+            if (raw) practiceAnswers = JSON.parse(raw) || {};
+        } catch (e) {
+            practiceAnswers = {};
         }
-        aiTimeouts.forEach(t => clearTimeout(t));
-        aiTimeouts = [];
     }
 
-    // ==================== CHỨC NĂNG CHỦ PHÒNG: TẠO PHÒNG & QUÉT QR ====================
+    function savePracticeAnswers() {
+        try {
+            localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceAnswers));
+        } catch (e) {}
+    }
+
+    function openPracticeMode(filterGroup = 'ALL') {
+        appRole = 'practice';
+        practiceFilter = filterGroup || 'ALL';
+        practiceCursor = 0;
+        buildPracticeFilteredList();
+        showView('view-practice');
+        renderPracticeUI();
+    }
+
+    function buildPracticeFilteredList() {
+        let filtered = questionBank.slice();
+        if (['A', 'B', 'C', 'D'].includes(practiceFilter)) {
+            filtered = filtered.filter(q => q.group === practiceFilter);
+        } else if (practiceFilter === 'WRONG') {
+            filtered = filtered.filter(q => {
+                const chosen = practiceAnswers[q.id];
+                return chosen !== undefined && chosen !== q.answer;
+            });
+        }
+
+        if (practiceShuffle) {
+            filtered = shuffleArray(filtered);
+        }
+        practiceList = filtered;
+        if (practiceCursor >= practiceList.length) {
+            practiceCursor = Math.max(0, practiceList.length - 1);
+        }
+    }
+
+    function setPracticeFilter(filter) {
+        practiceFilter = filter;
+        practiceCursor = 0;
+        buildPracticeFilteredList();
+        renderPracticeUI();
+    }
+
+    function togglePracticeShuffle() {
+        practiceShuffle = !practiceShuffle;
+        const btn = document.getElementById('btn-practice-shuffle');
+        if (btn) {
+            btn.innerHTML = practiceShuffle
+                ? `<i class="fa-solid fa-shuffle text-amber-400"></i> <span>Đang xáo trộn</span>`
+                : `<i class="fa-solid fa-shuffle text-cyan-400"></i> <span>Thứ tự gốc</span>`;
+        }
+        practiceCursor = 0;
+        buildPracticeFilteredList();
+        renderPracticeUI();
+    }
+
+    function resetPracticeProgress() {
+        practiceAnswers = {};
+        savePracticeAnswers();
+        if (practiceFilter === 'WRONG') {
+            practiceFilter = 'ALL';
+        }
+        practiceCursor = 0;
+        buildPracticeFilteredList();
+        renderPracticeUI();
+        showToast('Đã đặt lại toàn bộ tiến độ ôn luyện 200 câu!', 'info');
+    }
+
+    function navigatePractice(delta) {
+        if (practiceList.length === 0) return;
+        const nextIdx = practiceCursor + delta;
+        if (nextIdx >= 0 && nextIdx < practiceList.length) {
+            practiceCursor = nextIdx;
+            renderPracticeUI();
+        }
+    }
+
+    function jumpToPracticeIndex(idx) {
+        if (idx >= 0 && idx < practiceList.length) {
+            practiceCursor = idx;
+            renderPracticeUI();
+        }
+    }
+
+    function jumpToNextUnansweredPractice() {
+        if (practiceList.length === 0) return;
+        for (let step = 1; step <= practiceList.length; step++) {
+            const idx = (practiceCursor + step) % practiceList.length;
+            if (practiceAnswers[practiceList[idx].id] === undefined) {
+                practiceCursor = idx;
+                renderPracticeUI();
+                return;
+            }
+        }
+        showToast('Bạn đã trả lời tất cả câu hỏi trong danh sách lọc hiện tại!', 'success');
+    }
+
+    function selectPracticeOption(optionIdx) {
+        if (practiceList.length === 0) return;
+        const q = practiceList[practiceCursor];
+        practiceAnswers[q.id] = optionIdx;
+        savePracticeAnswers();
+
+        if (optionIdx === q.answer) {
+            playTone(780, 0.12, 'sine', 0.16);
+        } else {
+            playTone(220, 0.18, 'sawtooth', 0.12);
+        }
+        renderPracticeUI();
+    }
+
+    function renderPracticeUI() {
+        // Thống kê tổng quan 200 câu
+        let answeredCount = 0;
+        let correctCount = 0;
+        let wrongCount = 0;
+
+        questionBank.forEach(q => {
+            const ans = practiceAnswers[q.id];
+            if (ans !== undefined) {
+                answeredCount++;
+                if (ans === q.answer) correctCount++;
+                else wrongCount++;
+            }
+        });
+
+        document.getElementById('practice-progress-text').textContent =
+            `Đã làm: ${answeredCount}/${questionBank.length} • Đúng: ${correctCount} • Sai: ${wrongCount}`;
+
+        // Render các tab lọc
+        const countA = questionBank.filter(q => q.group === 'A').length;
+        const countB = questionBank.filter(q => q.group === 'B').length;
+        const countC = questionBank.filter(q => q.group === 'C').length;
+        const countD = questionBank.filter(q => q.group === 'D').length;
+
+        const tabs = [
+            { id: 'ALL', label: `Tất cả (${questionBank.length})` },
+            { id: 'A', label: `Mục A (${countA})` },
+            { id: 'B', label: `Mục B (${countB})` },
+            { id: 'C', label: `Mục C (${countC})` },
+            { id: 'D', label: `Mục D (${countD})` },
+            { id: 'WRONG', label: `Câu làm sai (${wrongCount})` }
+        ];
+
+        const tabsContainer = document.getElementById('practice-filter-tabs');
+        tabsContainer.innerHTML = tabs.map(t => {
+            const active = practiceFilter === t.id;
+            const cls = active
+                ? 'bg-emerald-500 text-slate-950 font-black border-emerald-400'
+                : 'bg-slate-900/90 hover:bg-slate-800 text-slate-300 font-bold border-slate-700';
+            return `<button onclick="setPracticeFilter('${t.id}')" class="px-3 py-1.5 rounded-xl border text-xs transition ${cls}">${t.label}</button>`;
+        }).join('');
+
+        // Render bảng điều hướng số câu bên phải
+        const gridMap = document.getElementById('practice-grid-map');
+        gridMap.innerHTML = practiceList.map((item, idx) => {
+            const ans = practiceAnswers[item.id];
+            const isCurrent = idx === practiceCursor;
+            let colorCls = 'bg-slate-800/90 text-slate-300 border-slate-700 hover:bg-slate-700';
+            if (ans !== undefined) {
+                colorCls = ans === item.answer
+                    ? 'bg-emerald-500/25 text-emerald-300 border-emerald-500/50'
+                    : 'bg-rose-500/25 text-rose-300 border-rose-500/50';
+            }
+            const ringCls = isCurrent ? 'ring-2 ring-amber-400 scale-105 font-black' : 'font-semibold';
+            return `<button onclick="jumpToPracticeIndex(${idx})" class="py-1.5 rounded-lg border text-xs font-mono-num transition ${colorCls} ${ringCls}">${item.origNum || item.id}</button>`;
+        }).join('');
+
+        // Nếu không có câu hỏi (ví dụ lọc câu sai nhưng chưa sai câu nào)
+        const optContainer = document.getElementById('practice-options-list');
+        const expBox = document.getElementById('practice-explanation-box');
+
+        if (practiceList.length === 0) {
+            document.getElementById('practice-q-counter').textContent = '0 / 0';
+            document.getElementById('practice-group-badge').textContent = 'Trống';
+            document.getElementById('practice-orig-id').textContent = '';
+            document.getElementById('practice-q-text').textContent =
+                practiceFilter === 'WRONG'
+                    ? 'Tuyệt vời! Bạn chưa có câu trả lời sai nào trong danh sách ôn luyện.'
+                    : 'Không có câu hỏi nào trong mục này.';
+            optContainer.innerHTML = '';
+            expBox.classList.add('hidden');
+            document.getElementById('btn-practice-prev').disabled = true;
+            document.getElementById('btn-practice-next').disabled = true;
+            return;
+        }
+
+        const q = practiceList[practiceCursor];
+        const chosen = practiceAnswers[q.id];
+        const meta = GROUP_METADATA[q.group] || GROUP_METADATA.A;
+
+        document.getElementById('practice-q-counter').textContent = `Câu ${practiceCursor + 1} / ${practiceList.length}`;
+        const groupBadge = document.getElementById('practice-group-badge');
+        groupBadge.textContent = meta.shortName;
+        groupBadge.className = `px-3 py-1 rounded-xl border font-bold text-xs ${meta.badgeClass}`;
+        document.getElementById('practice-orig-id').textContent = `Câu số #${q.origNum || q.id} trong ngân hàng`;
+        document.getElementById('practice-q-text').textContent = q.question;
+
+        const letters = ['A', 'B', 'C', 'D'];
+        optContainer.innerHTML = q.options.map((optText, idx) => {
+            let btnStyle = 'bg-slate-900/90 hover:bg-slate-800 border-slate-700 text-slate-200';
+            let badgeStyle = 'bg-slate-800 text-slate-300 border-slate-600';
+            let statusIcon = '';
+
+            if (chosen !== undefined) {
+                if (idx === q.answer) {
+                    btnStyle = 'bg-emerald-500/20 border-emerald-400 text-emerald-100';
+                    badgeStyle = 'bg-emerald-500 text-slate-950 border-emerald-400';
+                    statusIcon = `<i class="fa-solid fa-circle-check text-emerald-400 text-lg ml-auto shrink-0"></i>`;
+                } else if (idx === chosen) {
+                    btnStyle = 'bg-rose-500/20 border-rose-400 text-rose-100';
+                    badgeStyle = 'bg-rose-500 text-white border-rose-400';
+                    statusIcon = `<i class="fa-solid fa-circle-xmark text-rose-400 text-lg ml-auto shrink-0"></i>`;
+                } else {
+                    btnStyle = 'bg-slate-950/60 border-slate-800 text-slate-500';
+                }
+            }
+
+            return `
+                <button onclick="selectPracticeOption(${idx})" class="option-btn w-full p-4 rounded-2xl border-2 text-left flex items-center gap-3.5 ${btnStyle}">
+                    <span class="w-9 h-9 rounded-xl border flex items-center justify-center font-black text-sm shrink-0 ${badgeStyle}">${letters[idx]}</span>
+                    <span class="text-sm sm:text-base font-semibold leading-snug">${optText}</span>
+                    ${statusIcon}
+                </button>
+            `;
+        }).join('');
+
+        // Hiển thị giải thích & căn cứ pháp lý sau khi chọn
+        if (chosen !== undefined) {
+            const isRight = chosen === q.answer;
+            expBox.classList.remove('hidden');
+            expBox.className = isRight
+                ? 'p-4 rounded-2xl border bg-emerald-500/10 border-emerald-500/40 space-y-1.5'
+                : 'p-4 rounded-2xl border bg-rose-500/10 border-rose-500/40 space-y-1.5';
+
+            document.getElementById('practice-result-heading').innerHTML = isRight
+                ? `<span class="text-emerald-400"><i class="fa-solid fa-check-circle mr-1"></i> CHÍNH XÁC! Đáp án đúng là ${letters[q.answer]}.</span>`
+                : `<span class="text-rose-400"><i class="fa-solid fa-times-circle mr-1"></i> CHƯA CHÍNH XÁC! Bạn chọn ${letters[chosen]}, đáp án đúng là ${letters[q.answer]}.</span>`;
+
+            document.getElementById('practice-basis-text').textContent = q.basis
+                ? q.basis
+                : `Chuyên đề: ${meta.fullTitle}`;
+        } else {
+            expBox.classList.add('hidden');
+        }
+
+        document.getElementById('btn-practice-prev').disabled = practiceCursor <= 0;
+        document.getElementById('btn-practice-next').disabled = practiceCursor >= practiceList.length - 1;
+    }
+
+    /**
+     * ============================================================================
+     * PHẦN 7: QUẢN LÝ NGÂN HÀNG TÙY CHỈNH & XEM TRƯỚC 20 BỘ ĐỀ
+     * ============================================================================
+     */
+    function openBankModal() {
+        updateBankStatusBadges();
+        document.getElementById('modal-bank').classList.remove('hidden');
+    }
+
+    function handleImportBankFile(event) {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = e => {
+            document.getElementById('textarea-bank-import').value = e.target.result || '';
+            showToast('Đã đọc nội dung tệp. Bấm "Áp Dụng & Chia 20 Bộ Đề" để lưu!', 'info');
+        };
+        reader.readAsText(file, 'UTF-8');
+    }
+
+    function parseAndSaveCustomBank() {
+        const raw = document.getElementById('textarea-bank-import').value.trim();
+        if (!raw) {
+            showToast('Vui lòng dán nội dung câu hỏi hoặc tải tệp lên trước!', 'warning');
+            return;
+        }
+
+        let imported = [];
+        try {
+            if (raw.startsWith('[')) {
+                const jsonArr = JSON.parse(raw);
+                imported = jsonArr.map((item, i) => ({
+                    id: i + 1,
+                    origNum: item.origNum || i + 1,
+                    group: ['A', 'B', 'C', 'D'].includes(item.group) ? item.group : 'A',
+                    question: String(item.question || ''),
+                    options: Array.isArray(item.options) ? item.options.slice(0, 4) : [],
+                    answer: typeof item.answer === 'number' ? item.answer : 0,
+                    basis: String(item.basis || '')
+                })).filter(q => q.question && q.options.length === 4);
+            } else {
+                imported = parseBankFromRawText(raw);
+            }
+        } catch (err) {
+            imported = parseBankFromRawText(raw);
+        }
+
+        if (imported.length < 10) {
+            showToast(`Chỉ nhận diện được ${imported.length} câu hợp lệ (cần tối thiểu 10 câu đủ 4 phương án A, B, C, D).`, 'error');
+            return;
+        }
+
+        questionBank = imported;
+        try {
+            localStorage.setItem(BANK_STORAGE_KEY, JSON.stringify(questionBank));
+        } catch (e) {}
+
+        twentyDecks = buildTwentyStratifiedDecks(questionBank);
+        updateBankStatusBadges();
+        if (appRole === 'host') renderDeckSelectorGrid();
+        document.getElementById('modal-bank').classList.add('hidden');
+        showToast(`Đã nạp thành công ${questionBank.length} câu hỏi và chia lại 20 bộ đề!`, 'success');
+    }
+
+    function resetDefault200Bank() {
+        try {
+            localStorage.removeItem(BANK_STORAGE_KEY);
+        } catch (e) {}
+        questionBank = parseBankFromRawText(RAW_200_QUESTIONS_TEXT);
+        twentyDecks = buildTwentyStratifiedDecks(questionBank);
+        updateBankStatusBadges();
+        if (appRole === 'host') renderDeckSelectorGrid();
+        showToast('Đã khôi phục nguyên bản 200 câu hỏi chuẩn PCCC & CNCH!', 'success');
+    }
+
+    function previewSelectedDeck() {
+        const deck = twentyDecks[selectedDeckIndex] || [];
+        const deckNumStr = String(selectedDeckIndex + 1).padStart(2, '0');
+        document.getElementById('preview-deck-title').textContent = `Chi Tiết Bộ Đề Số ${deckNumStr} (10 Câu)`;
+
+        const cA = deck.filter(q => q.group === 'A').length;
+        const cB = deck.filter(q => q.group === 'B').length;
+        const cC = deck.filter(q => q.group === 'C').length;
+        const cD = deck.filter(q => q.group === 'D').length;
+        document.getElementById('preview-deck-summary').textContent =
+            `Phân bổ đủ 4 nhóm: Mục A (${cA} câu) • Mục B (${cB} câu) • Mục C (${cC} câu) • Mục D (${cD} câu)`;
+
+        const letters = ['A', 'B', 'C', 'D'];
+        const body = document.getElementById('preview-deck-body');
+        body.innerHTML = deck.map((q, idx) => {
+            const meta = GROUP_METADATA[q.group] || GROUP_METADATA.A;
+            return `
+                <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-2">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-black text-amber-400">Câu ${idx + 1} (Ngân hàng #${q.origNum || q.id})</span>
+                        <span class="px-2.5 py-0.5 rounded-lg border text-[11px] font-bold ${meta.badgeClass}">${meta.shortName}</span>
+                    </div>
+                    <p class="font-bold text-white">${q.question}</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs">
+                        ${q.options.map((opt, oIdx) => `
+                            <div class="px-3 py-1.5 rounded-xl border ${oIdx === q.answer ? 'bg-emerald-500/20 border-emerald-500/50 text-emerald-300 font-bold' : 'bg-slate-900 border-slate-800 text-slate-400'}">
+                                ${letters[oIdx]}. ${opt}
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }).join('');
+
+        document.getElementById('modal-preview-deck').classList.remove('hidden');
+    }
+
+    /**
+     * ============================================================================
+     * PHẦN 8: KẾT NỐI P2P (CHỦ PHÒNG & THÍ SINH), MÃ QR & VÒNG QUAY 20 ĐỀ
+     * ============================================================================
+     */
+    const PEER_PREFIX = 'pccc-arena-room-';
+
     function generateRoomCode() {
-        return Math.floor(1000 + Math.random() * 9000).toString();
+        return String(Math.floor(1000 + Math.random() * 9000));
     }
 
-    function getJoinUrl() {
+    function getJoinUrlForQR() {
         const customInput = document.getElementById('input-public-url');
         const customVal = customInput ? customInput.value.trim() : '';
         if (customVal && /^https?:\/\//i.test(customVal)) {
@@ -2963,166 +3081,203 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
             urlObj.searchParams.set('room', roomCode);
             return urlObj.toString();
         }
-        const currentUrl = new URL(window.location.href);
-        currentUrl.searchParams.set('room', roomCode);
-        return currentUrl.toString();
+        const currentHref = window.location.href;
+        if (/^https?:\/\//i.test(currentHref)) {
+            const urlObj = new URL(currentHref);
+            urlObj.searchParams.set('room', roomCode);
+            return urlObj.toString();
+        }
+        return `ROOM:${roomCode}`;
     }
 
-    function refreshRoomQR() {
-        const joinUrl = getJoinUrl();
+    function renderRoomQRCode() {
         const canvas = document.getElementById('qr-canvas');
-        InternalQR.renderToCanvas(canvas, joinUrl);
+        const urlStr = getJoinUrlForQR();
+        InternalQR.renderToCanvas(canvas, urlStr);
 
-        const isLocal = window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-        const customVal = document.getElementById('input-public-url').value.trim();
-        const warnBox = document.getElementById('qr-local-warning');
-        const badgeBox = document.getElementById('qr-url-badge');
-
-        if (isLocal && !customVal) {
-            warnBox.classList.remove('hidden');
-            badgeBox.innerHTML = `<i class="fa-solid fa-circle-info text-amber-400"></i> <span class="text-amber-300">Đang dùng địa chỉ nội bộ (${window.location.protocol})</span>`;
+        const isHttp = /^https?:\/\//i.test(window.location.href) || /^https?:\/\//i.test((document.getElementById('input-public-url')?.value || '').trim());
+        const badge = document.getElementById('qr-url-badge');
+        const warn = document.getElementById('qr-local-warning');
+        if (isHttp) {
+            badge.classList.remove('hidden');
+            warn.classList.add('hidden');
         } else {
-            warnBox.classList.add('hidden');
-            badgeBox.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-400"></i> <span class="text-emerald-400">Mã QR đã gắn link phòng ${roomCode}</span>`;
+            badge.classList.add('hidden');
+            warn.classList.remove('hidden');
         }
     }
 
     function updateCustomPublicUrl() {
-        const val = document.getElementById('input-public-url').value.trim();
-        if (!/^https?:\/\//i.test(val)) {
-            showToast('Đường dẫn phải bắt đầu bằng http:// hoặc https://', 'error');
-            return;
-        }
-        refreshRoomQR();
-        showToast('Đã cập nhật đường dẫn lên mã QR!', 'success');
+        renderRoomQRCode();
+        showToast('Đã cập nhật mã QR theo đường dẫn trang web!', 'success');
     }
 
     function copyRoomLink() {
-        const url = getJoinUrl();
+        const textToCopy = getJoinUrlForQR();
         const temp = document.createElement('textarea');
-        temp.value = url;
+        temp.value = textToCopy;
         document.body.appendChild(temp);
         temp.select();
-        document.execCommand('copy');
-        temp.remove();
-        showToast(`Đã sao chép đường dẫn mời vào phòng ${roomCode}!`, 'success');
+        try {
+            document.execCommand('copy');
+            showToast(`Đã sao chép: ${textToCopy}`, 'success');
+        } catch (e) {
+            showToast(`Mã phòng của bạn là: ${roomCode}`, 'info');
+        }
+        document.body.removeChild(temp);
     }
 
-    function initHostRoom(simulationMode = false) {
+    function initHostRoom(simMode = false) {
         appRole = 'host';
-        isSimMode = simulationMode;
+        isSimMode = simMode;
         roomCode = generateRoomCode();
         hostConnections = {};
+        selectedDeckIndex = 0;
+
         matchState = {
             phase: 'idle',
-            deckIndex: selectedDeckIndex,
+            deckIndex: 0,
             questionIndex: 0,
-            readingTimeLeft: 45,
+            readingTimeLeft: 30,
             answerWindowStartMs: 0,
             players: {}
         };
 
         document.getElementById('display-room-code').textContent = roomCode;
-        document.getElementById('host-mode-badge').textContent = isSimMode ? 'Chế độ Giả lập 4 AI' : 'Chế độ Trực tuyến P2P';
+        document.getElementById('host-mode-badge').textContent = simMode
+            ? 'Chế độ Chơi thử 1 máy (4 AI)'
+            : 'Chế độ Trực tuyến P2P';
 
-        showView('view-host-lobby');
+        renderRoomQRCode();
         renderDeckSelectorGrid();
-        refreshRoomQR();
+        showView('view-host-lobby');
 
-        if (isSimMode) {
-            const bots = [
-                { id: 'bot_1', name: 'Đội PCCC Số 01 (AI)' },
-                { id: 'bot_2', name: 'Công An Phường 3 (AI)' },
-                { id: 'bot_3', name: 'Tổ Liên Gia A2 (AI)' },
-                { id: 'bot_4', name: 'Đội Dân Phòng Xã (AI)' }
+        if (simMode) {
+            // Thêm 4 thí sinh AI giả lập
+            const aiBots = [
+                { id: 'ai-1', name: 'Đội PCCC Số 01 (AI)', isAI: true },
+                { id: 'ai-2', name: 'Tổ Liên Gia Khu Phố 2 (AI)', isAI: true },
+                { id: 'ai-3', name: 'Đội Dân Phòng Phường 3 (AI)', isAI: true },
+                { id: 'ai-4', name: 'Cán Bộ Kiểm Tra Cơ Sở (AI)', isAI: true }
             ];
-            bots.forEach(b => {
-                matchState.players[b.id] = {
-                    id: b.id,
-                    name: b.name,
+            aiBots.forEach(bot => {
+                matchState.players[bot.id] = {
+                    id: bot.id,
+                    name: bot.name,
+                    isAI: true,
                     correctCount: 0,
                     totalReactionMs: 0,
                     lastAnswer: null,
-                    lastCorrect: false,
                     lastReactionMs: null,
-                    isBot: true
+                    lastIsCorrect: false
                 };
             });
-            updateLobbyPlayersUI();
-            showToast('Đã tạo phòng giả lập cùng 4 đối thủ AI!', 'success');
+            renderLobbyPlayersList();
+            showToast('Đã khởi tạo phòng chơi thử với 4 đối thủ AI!', 'success');
             return;
         }
 
-        // Khởi tạo PeerJS Host với mã định danh pccc-arena-{roomCode}
-        const hostPeerId = `pccc-arena-${roomCode}`;
+        // Khởi tạo PeerJS Host
+        if (typeof Peer === 'undefined') {
+            showToast('Không tải được thư viện kết nối trực tuyến. Hãy dùng chế độ Chơi thử 1 máy!', 'error');
+            return;
+        }
+
         try {
-            peer = new Peer(hostPeerId, { debug: 1 });
+            if (peer) peer.destroy();
+            peer = new Peer(PEER_PREFIX + roomCode);
+
             peer.on('open', () => {
                 showToast(`Phòng thi ${roomCode} đã sẵn sàng nhận thí sinh!`, 'success');
             });
-            peer.on('connection', (conn) => {
+
+            peer.on('connection', conn => {
                 conn.on('open', () => {
                     hostConnections[conn.peer] = conn;
                 });
-                conn.on('data', (data) => handleHostReceiveData(conn, data));
+
+                conn.on('data', data => {
+                    handleHostIncomingData(conn, data);
+                });
+
                 conn.on('close', () => {
                     delete hostConnections[conn.peer];
-                    if (matchState.players[conn.peer]) {
-                        delete matchState.players[conn.peer];
-                        updateLobbyPlayersUI();
-                    }
                 });
             });
-            peer.on('error', (err) => {
-                showToast('Lỗi kết nối máy chủ trung chuyển: ' + err.type, 'error');
+
+            peer.on('error', err => {
+                if (err && err.type === 'unavailable-id') {
+                    roomCode = generateRoomCode();
+                    document.getElementById('display-room-code').textContent = roomCode;
+                    renderRoomQRCode();
+                    initHostRoom(false);
+                } else {
+                    showToast('Lỗi kết nối mạng P2P: ' + (err.message || err.type), 'error');
+                }
             });
         } catch (e) {
-            showToast('Trình duyệt không hỗ trợ kết nối P2P trực tuyến.', 'error');
+            showToast('Không thể mở kết nối trực tuyến trên trình duyệt này.', 'error');
         }
     }
 
-    function handleHostReceiveData(conn, data) {
+    function handleHostIncomingData(conn, data) {
         if (!data || !data.type) return;
 
-        if (data.type === 'JOIN') {
-            const pId = conn.peer;
-            const pName = (data.name || 'Thí sinh').slice(0, 30);
-            matchState.players[pId] = {
-                id: pId,
-                name: pName,
-                correctCount: 0,
-                totalReactionMs: 0,
-                lastAnswer: null,
-                lastCorrect: false,
-                lastReactionMs: null,
-                isBot: false
-            };
-            updateLobbyPlayersUI();
-            conn.send({ type: 'JOIN_ACK', roomCode, playerId: pId });
+        if (data.type === 'JOIN_ROOM') {
+            const pId = data.playerId || conn.peer;
+            const pName = (data.name || 'Thí sinh').trim().slice(0, 28);
+            hostConnections[pId] = conn;
+
+            if (!matchState.players[pId]) {
+                matchState.players[pId] = {
+                    id: pId,
+                    name: pName,
+                    isAI: false,
+                    correctCount: 0,
+                    totalReactionMs: 0,
+                    lastAnswer: null,
+                    lastReactionMs: null,
+                    lastIsCorrect: false
+                };
+            } else {
+                matchState.players[pId].name = pName;
+            }
+
+            conn.send({
+                type: 'JOIN_ACCEPTED',
+                roomCode: roomCode,
+                playerId: pId,
+                playerName: pName
+            });
+
+            renderLobbyPlayersList();
             showToast(`${pName} vừa tham gia phòng thi!`, 'info');
         }
 
         if (data.type === 'SUBMIT_ANSWER') {
-            // Chỉ chấp nhận chốt đáp án khi cổng 5 giây đang mở (phase === 'answering5')
-            if (matchState.phase !== 'answering5') return;
-            const p = matchState.players[conn.peer];
-            if (!p || p.lastAnswer !== null) return;
+            const pId = data.playerId || conn.peer;
+            const player = matchState.players[pId];
+            if (!player || matchState.phase !== 'answering5') return;
+            if (player.lastAnswer !== null) return; // Chỉ ghi nhận lần chọn đầu tiên trong 5s
 
-            const currentQ = twentyDecks[matchState.deckIndex][matchState.questionIndex];
-            const nowMs = Date.now();
-            const reaction = Math.min(5000, Math.max(50, nowMs - matchState.answerWindowStartMs));
-            const isCorrect = data.optionIndex === currentQ.answer;
+            const deck = twentyDecks[matchState.deckIndex] || [];
+            const q = deck[matchState.questionIndex];
+            if (!q) return;
 
-            p.lastAnswer = data.optionIndex;
-            p.lastCorrect = isCorrect;
-            p.lastReactionMs = reaction;
+            const chosen = Number(data.optionIndex);
+            const reaction = Math.max(50, Math.min(5000, Math.round(data.reactionMs || (performance.now() - matchState.answerWindowStartMs))));
+            const isCorrect = chosen === q.answer;
+
+            player.lastAnswer = chosen;
+            player.lastReactionMs = reaction;
+            player.lastIsCorrect = isCorrect;
             if (isCorrect) {
-                p.correctCount += 1;
-                p.totalReactionMs += reaction;
+                player.correctCount += 1;
+                player.totalReactionMs += reaction;
             }
 
             updateHostAnsweredCounter();
-            checkAllPlayersAnswered();
+            checkIfAllPlayersAnswered();
         }
     }
 
@@ -3134,39 +3289,44 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
         });
     }
 
-    function updateLobbyPlayersUI() {
-        const list = Object.values(matchState.players);
-        document.getElementById('lobby-player-count').textContent = `${list.length} người`;
-        const box = document.getElementById('lobby-players-list');
-        if (list.length === 0) {
-            box.innerHTML = `<span class="text-xs text-slate-500 italic">Đang chờ thí sinh quét mã QR hoặc nhập mã phòng...</span>`;
+    function renderLobbyPlayersList() {
+        const container = document.getElementById('lobby-players-list');
+        const players = Object.values(matchState.players);
+        document.getElementById('lobby-player-count').textContent = `${players.length} người`;
+
+        if (players.length === 0) {
+            container.innerHTML = `<span class="text-xs text-slate-500 italic">Đang chờ thí sinh quét mã QR hoặc nhập mã phòng...</span>`;
             return;
         }
-        box.innerHTML = list.map(p => `
-            <span class="px-3 py-1.5 rounded-xl bg-cyan-500/15 border border-cyan-500/35 text-cyan-200 text-xs font-bold flex items-center gap-1.5">
-                <i class="fa-solid ${p.isBot ? 'fa-robot text-amber-400' : 'fa-user text-cyan-400'}"></i>
-                ${escapeHtml(p.name)}
+
+        container.innerHTML = players.map(p => `
+            <span class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs font-bold text-slate-200 flex items-center gap-1.5">
+                <i class="fa-solid ${p.isAI ? 'fa-robot text-amber-400' : 'fa-user text-cyan-400'}"></i>
+                ${p.name}
             </span>
         `).join('');
     }
 
-    // ==================== CHỌN & QUAY 20 BỘ ĐỀ PHÂN TẦNG A-B-C-D ====================
     function renderDeckSelectorGrid() {
         const grid = document.getElementById('deck-selector-grid');
+        if (!grid) return;
+
         grid.innerHTML = twentyDecks.map((deck, idx) => {
-            const isSelected = idx === selectedDeckIndex;
             const numStr = String(idx + 1).padStart(2, '0');
+            const selected = idx === selectedDeckIndex;
+            const cls = selected
+                ? 'bg-gradient-to-br from-amber-500 to-orange-500 text-slate-950 border-amber-300 font-black shadow-lg shadow-amber-500/25 scale-105'
+                : 'bg-slate-900/90 hover:bg-slate-800 text-slate-200 border-slate-700 font-bold';
             return `
-                <button onclick="selectDeck(${idx})"
-                    class="p-2.5 rounded-2xl border-2 text-center transition flex flex-col items-center justify-center ${isSelected
-                        ? 'bg-amber-500/25 border-amber-400 text-white shadow-lg shadow-amber-500/20 scale-105'
-                        : 'bg-slate-950/80 hover:bg-slate-900 border-slate-800 text-slate-300'}">
-                    <span class="text-xs sm:text-sm font-black font-mono-num">ĐỀ ${numStr}</span>
-                    <span class="text-[10px] text-slate-400 mt-0.5">A•B•C•D</span>
+                <button onclick="selectDeck(${idx})" class="py-2.5 px-2 rounded-xl border text-xs transition flex flex-col items-center justify-center ${cls}">
+                    <span>ĐỀ ${numStr}</span>
+                    <span class="text-[9px] opacity-80">A-B-C-D</span>
                 </button>
             `;
         }).join('');
-        document.getElementById('selected-deck-label').textContent = `ĐỀ ${String(selectedDeckIndex + 1).padStart(2, '0')}`;
+
+        const label = document.getElementById('selected-deck-label');
+        if (label) label.textContent = `ĐỀ ${String(selectedDeckIndex + 1).padStart(2, '0')}`;
     }
 
     function selectDeck(idx) {
@@ -3175,45 +3335,9 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
         renderDeckSelectorGrid();
     }
 
-    function previewSelectedDeck() {
-        const deck = twentyDecks[selectedDeckIndex];
-        const numStr = String(selectedDeckIndex + 1).padStart(2, '0');
-        document.getElementById('preview-deck-title').textContent = `Chi Tiết Bộ Đề Số ${numStr} (10 Câu)`;
-
-        const cA = deck.filter(q => q.group === 'A').length;
-        const cB = deck.filter(q => q.group === 'B').length;
-        const cC = deck.filter(q => q.group === 'C').length;
-        const cD = deck.filter(q => q.group === 'D').length;
-        document.getElementById('preview-deck-summary').textContent =
-            `Phân bổ đầy đủ 4 nhóm: Nhóm A (${cA} câu) • Nhóm B (${cB} câu) • Nhóm C (${cC} câu) • Nhóm D (${cD} câu)`;
-
-        const letters = ['A', 'B', 'C', 'D'];
-        document.getElementById('preview-deck-body').innerHTML = deck.map((q, idx) => {
-            const grpMeta = GROUP_METADATA[q.group] || GROUP_METADATA['A'];
-            return `
-                <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-2">
-                    <div class="flex items-center justify-between gap-2">
-                        <span class="text-xs font-black text-cyan-400">Câu ${idx + 1} (Gốc #${q.id})</span>
-                        <span class="px-2.5 py-0.5 rounded-lg border text-[11px] font-bold ${grpMeta.badgeClass}">${grpMeta.shortName}</span>
-                    </div>
-                    <p class="font-bold text-white">${escapeHtml(q.question)}</p>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs pt-1">
-                        ${q.options.map((opt, oIdx) => `
-                            <div class="px-3 py-1.5 rounded-xl border ${oIdx === q.answer ? 'bg-emerald-500/20 border-emerald-500/50 text-emerald-300 font-bold' : 'bg-slate-900/80 border-slate-800 text-slate-400'}">
-                                ${letters[oIdx]}. ${escapeHtml(opt)}
-                            </div>
-                        `).join('')}
-                    </div>
-                </div>
-            `;
-        }).join('');
-
-        document.getElementById('modal-preview-deck').classList.remove('hidden');
-    }
-
-    // ==================== VÒNG QUAY MAY MẮN CHỌN BỘ ĐỀ (ĐỒNG BỘ TRỰC TIẾP) ====================
+    // ==================== VÒNG QUAY MAY MẮN CHỌN BỘ ĐỀ ====================
     let wheelAngle = 0;
-    let wheelSpinning = false;
+    let isWheelSpinning = false;
 
     function drawWheelOnCanvas(canvasId, angleRad) {
         const canvas = document.getElementById(canvasId);
@@ -3224,29 +3348,31 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
         const radius = cx - 4;
         const sliceCount = 20;
         const arc = (Math.PI * 2) / sliceCount;
-        const palette = ['#f59e0b', '#0ea5e9', '#10b981', '#f43f5e', '#8b5cf6'];
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
 
+        const colors = ['#0f172a', '#1e293b', '#0284c7', '#d97706'];
         for (let i = 0; i < sliceCount; i++) {
-            const start = angleRad + i * arc;
+            const start = angleRad + i * arc - Math.PI / 2 - arc / 2;
             const end = start + arc;
+
             ctx.beginPath();
             ctx.moveTo(cx, cy);
             ctx.arc(cx, cy, radius, start, end);
             ctx.closePath();
-            ctx.fillStyle = palette[i % palette.length];
+            ctx.fillStyle = colors[i % colors.length];
             ctx.fill();
+            ctx.strokeStyle = 'rgba(255,255,255,0.18)';
             ctx.lineWidth = 1.5;
-            ctx.strokeStyle = '#0f172a';
             ctx.stroke();
 
+            // Nhãn số đề 01 -> 20
             ctx.save();
             ctx.translate(cx, cy);
             ctx.rotate(start + arc / 2);
             ctx.textAlign = 'right';
-            ctx.fillStyle = '#ffffff';
-            ctx.font = 'bold 12px JetBrains Mono, monospace';
+            ctx.fillStyle = '#f8fafc';
+            ctx.font = 'bold 12px "JetBrains Mono", monospace';
             ctx.fillText(String(i + 1).padStart(2, '0'), radius - 14, 4);
             ctx.restore();
         }
@@ -3255,105 +3381,399 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
     function openDeckWheelModal() {
         document.getElementById('modal-deck-wheel').classList.remove('hidden');
         drawWheelOnCanvas('deck-wheel-canvas', wheelAngle);
-        broadcastToPlayers({ type: 'WHEEL_OPEN', angle: wheelAngle });
+        broadcastToPlayers({ type: 'OPEN_WHEEL' });
     }
 
     function closeDeckWheelModal() {
-        if (wheelSpinning) return;
+        if (isWheelSpinning) return;
         document.getElementById('modal-deck-wheel').classList.add('hidden');
-        broadcastToPlayers({ type: 'WHEEL_CLOSE' });
+        broadcastToPlayers({ type: 'CLOSE_WHEEL', selectedDeck: selectedDeckIndex });
     }
 
     function spinDeckWheel() {
-        if (wheelSpinning) return;
-        wheelSpinning = true;
+        if (isWheelSpinning) return;
+        isWheelSpinning = true;
+
         const targetIndex = Math.floor(Math.random() * 20);
         const sliceArc = (Math.PI * 2) / 20;
-        // Kim chỉ ở đỉnh trên (-Math.PI / 2)
-        const targetAngle = -Math.PI / 2 - (targetIndex + 0.5) * sliceArc;
-        const extraSpins = Math.PI * 2 * (6 + Math.floor(Math.random() * 3));
-        const startAngle = wheelAngle;
-        const delta = extraSpins + ((targetAngle - startAngle) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
-        const duration = 4200;
+        const extraSpins = (5 + Math.floor(Math.random() * 3)) * Math.PI * 2;
+        const targetAngle = extraSpins - targetIndex * sliceArc;
+        const startAngle = wheelAngle % (Math.PI * 2);
+        const duration = 3800;
         const startTime = performance.now();
 
         document.getElementById('wheel-result-banner').innerHTML =
-            `<span class="text-xs font-bold text-amber-300 animate-pulse"><i class="fa-solid fa-spinner fa-spin mr-1"></i> Đang quay ngẫu nhiên trong 20 bộ đề...</span>`;
+            `<span class="text-xs font-bold text-amber-300 animate-pulse"><i class="fa-solid fa-spinner fa-spin mr-1"></i> Đang quay ngẫu nhiên chọn 1 trong 20 bộ đề...</span>`;
 
-        broadcastToPlayers({ type: 'WHEEL_SPIN_START', targetIndex, duration });
+        broadcastToPlayers({
+            type: 'SPIN_WHEEL',
+            targetIndex,
+            duration
+        });
 
         function step(now) {
             const elapsed = now - startTime;
             const t = Math.min(1, elapsed / duration);
-            const easeOut = 1 - Math.pow(1 - t, 4);
-            wheelAngle = startAngle + delta * easeOut;
+            // Ease-out cubic
+            const ease = 1 - Math.pow(1 - t, 3);
+            wheelAngle = startAngle + (targetAngle - startAngle) * ease;
             drawWheelOnCanvas('deck-wheel-canvas', wheelAngle);
 
             if (t < 1) {
                 requestAnimationFrame(step);
             } else {
-                wheelSpinning = false;
+                isWheelSpinning = false;
                 selectDeck(targetIndex);
                 const numStr = String(targetIndex + 1).padStart(2, '0');
-                playTone(880, 0.25, 'triangle', 0.2);
+                playTone(880, 0.2, 'triangle', 0.22);
                 document.getElementById('wheel-result-banner').innerHTML =
-                    `<span class="text-sm font-black text-emerald-400"><i class="fa-solid fa-award mr-1"></i> TRÚNG BỘ ĐỀ SỐ ${numStr} (Đủ 4 nhóm A-B-C-D)!</span>`;
-                broadcastToPlayers({ type: 'WHEEL_SPIN_END', targetIndex });
+                    `<span class="text-sm font-black text-emerald-400"><i class="fa-solid fa-trophy mr-1"></i> KẾT QUẢ QUAY: BỘ ĐỀ SỐ ${numStr} (Đủ 4 mục A-B-C-D)</span>`;
             }
         }
         requestAnimationFrame(step);
     }
 
-    // ==================== LUỒNG THI ĐẤU CHỦ PHÒNG: 45S ĐỌC ĐỀ -> TỰ CHUYỂN 5S TRẢ LỜI ====================
-    function startMatchAsHost() {
-        const playerCount = Object.keys(matchState.players).length;
-        if (playerCount === 0) {
-            showToast('Phòng chưa có thí sinh nào! Hãy mời thí sinh hoặc dùng chế độ Chơi thử 4 AI.', 'warn');
-            return;
+    function animatePlayerWheel(targetIndex, duration) {
+        const sliceArc = (Math.PI * 2) / 20;
+        const extraSpins = 6 * Math.PI * 2;
+        const targetAngle = extraSpins - targetIndex * sliceArc;
+        const startTime = performance.now();
+
+        document.getElementById('player-wheel-status').innerHTML =
+            `<i class="fa-solid fa-spinner fa-spin mr-1"></i> Vòng quay đang chạy...`;
+
+        function step(now) {
+            const elapsed = now - startTime;
+            const t = Math.min(1, elapsed / duration);
+            const ease = 1 - Math.pow(1 - t, 3);
+            const angle = targetAngle * ease;
+            drawWheelOnCanvas('player-wheel-canvas', angle);
+            if (t < 1) {
+                requestAnimationFrame(step);
+            } else {
+                const numStr = String(targetIndex + 1).padStart(2, '0');
+                document.getElementById('player-wheel-status').innerHTML =
+                    `<span class="text-emerald-400"><i class="fa-solid fa-check-circle mr-1"></i> Đã chọn: BỘ ĐỀ SỐ ${numStr}</span>`;
+            }
         }
-
-        // Reset điểm toàn bộ thí sinh về 0
-        Object.values(matchState.players).forEach(p => {
-            p.correctCount = 0;
-            p.totalReactionMs = 0;
-            p.lastAnswer = null;
-            p.lastCorrect = false;
-            p.lastReactionMs = null;
-        });
-
-        matchState.deckIndex = selectedDeckIndex;
-        matchState.questionIndex = 0;
-        prepareQuestionForHost(0);
+        requestAnimationFrame(step);
     }
 
     /**
-     * Bước 1: Hiển thị câu hỏi mới trên màn hình Chủ phòng & Thí sinh ở trạng thái sẵn sàng
-     * Chủ phòng ấn "BẮT ĐẦU (45S ĐỌC + 5S TRẢ LỜI)" để khởi động đồng hồ 45s đọc câu hỏi.
+     * ============================================================================
+     * PHẦN 9: THÍ SINH THAM GIA PHÒNG & XỬ LÝ SỰ KIỆN THI ĐẤU
+     * ============================================================================
      */
+    function joinAsPlayer() {
+        const code = (document.getElementById('input-join-code').value || '').trim().toUpperCase();
+        const name = (document.getElementById('input-player-name').value || '').trim();
+
+        if (!code || code.length < 4) {
+            showToast('Vui lòng nhập mã phòng gồm 4 chữ số!', 'warning');
+            return;
+        }
+        if (!name) {
+            showToast('Vui lòng nhập Họ tên hoặc Tên đội thi của bạn!', 'warning');
+            return;
+        }
+        if (typeof Peer === 'undefined') {
+            showToast('Trình duyệt chưa tải được thư viện kết nối trực tuyến.', 'error');
+            return;
+        }
+
+        const btn = document.getElementById('btn-join-room-submit');
+        btn.disabled = true;
+        btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Đang kết nối phòng ${code}...`;
+
+        appRole = 'player';
+        roomCode = code;
+        myPlayerName = name;
+        myPlayerId = 'player-' + Math.random().toString(36).slice(2, 9);
+
+        try {
+            if (peer) peer.destroy();
+            peer = new Peer();
+
+            peer.on('open', () => {
+                playerConn = peer.connect(PEER_PREFIX + roomCode, { reliable: true });
+
+                playerConn.on('open', () => {
+                    playerConn.send({
+                        type: 'JOIN_ROOM',
+                        playerId: myPlayerId,
+                        name: myPlayerName
+                    });
+                });
+
+                playerConn.on('data', data => {
+                    handlePlayerIncomingData(data);
+                });
+
+                playerConn.on('close', () => {
+                    showToast('Kết nối tới Chủ phòng đã đóng!', 'warning');
+                });
+            });
+
+            peer.on('error', () => {
+                btn.disabled = false;
+                btn.innerHTML = `<i class="fa-solid fa-right-to-bracket"></i> Vào Phòng Thi Ngay`;
+                showToast(`Không tìm thấy phòng ${code}. Hãy kiểm tra lại mã phòng!`, 'error');
+            });
+        } catch (e) {
+            btn.disabled = false;
+            btn.innerHTML = `<i class="fa-solid fa-right-to-bracket"></i> Vào Phòng Thi Ngay`;
+            showToast('Lỗi kết nối tới phòng thi.', 'error');
+        }
+    }
+
+    function handlePlayerIncomingData(data) {
+        if (!data || !data.type) return;
+
+        if (data.type === 'JOIN_ACCEPTED') {
+            const btn = document.getElementById('btn-join-room-submit');
+            btn.disabled = false;
+            btn.innerHTML = `<i class="fa-solid fa-right-to-bracket"></i> Vào Phòng Thi Ngay`;
+
+            document.getElementById('player-room-badge').textContent = data.roomCode;
+            document.getElementById('player-welcome-name').textContent = `Xin chào, ${data.playerName}!`;
+            showView('view-player-lobby');
+            showToast('Đã vào phòng thi thành công!', 'success');
+        }
+
+        if (data.type === 'OPEN_WHEEL') {
+            showView('view-player-wheel');
+            drawWheelOnCanvas('player-wheel-canvas', 0);
+            document.getElementById('player-wheel-status').textContent = 'Đang chờ Chủ phòng bấm quay...';
+        }
+
+        if (data.type === 'SPIN_WHEEL') {
+            showView('view-player-wheel');
+            animatePlayerWheel(data.targetIndex, data.duration || 3800);
+        }
+
+        if (data.type === 'CLOSE_WHEEL') {
+            showView('view-player-lobby');
+        }
+
+        // Nhận câu hỏi mới ở trạng thái sẵn sàng (chờ bấm Bắt đầu)
+        if (data.type === 'PREPARE_QUESTION') {
+            clearTimersAndAI();
+            playerCurrentQ = data.question;
+            playerPhase = 'mcReading';
+            playerChosenOption = null;
+            playerReactionMs = null;
+
+            showView('view-player-game');
+            document.getElementById('player-q-index').textContent = data.qIndex + 1;
+            const meta = GROUP_METADATA[playerCurrentQ.group] || GROUP_METADATA.A;
+            document.getElementById('player-q-group-badge').textContent = meta.shortName;
+            document.getElementById('player-q-text').textContent = playerCurrentQ.question;
+
+            document.getElementById('player-phase-text').textContent = 'CHỜ BẮT ĐẦU';
+            document.getElementById('player-phase-text').className = 'text-[11px] font-extrabold uppercase text-amber-400';
+            document.getElementById('player-timer-num').textContent = '30s';
+
+            document.getElementById('player-tap-banner').className =
+                'px-4 py-2.5 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-200 text-xs font-bold text-center';
+            document.getElementById('player-tap-banner').innerHTML =
+                `<i class="fa-solid fa-hourglass-start mr-1"></i> Chờ Chủ phòng ấn Bắt đầu để đếm ngược 30s đọc câu hỏi...`;
+
+            renderPlayerOptions();
+        }
+
+        // Giai đoạn 1: Đếm ngược 30s đọc câu hỏi
+        if (data.type === 'START_READING_45') {
+            clearTimersAndAI();
+            playerPhase = 'reading45';
+            playerReadingLeft = data.seconds || 30;
+
+            document.getElementById('player-phase-text').textContent = 'ĐỌC CÂU HỎI';
+            document.getElementById('player-phase-text').className = 'text-[11px] font-extrabold uppercase text-cyan-400';
+            document.getElementById('player-timer-num').textContent = `${playerReadingLeft}s`;
+
+            document.getElementById('player-tap-banner').className =
+                'px-4 py-2.5 rounded-xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-200 text-xs font-bold text-center';
+            document.getElementById('player-tap-banner').innerHTML =
+                `<i class="fa-solid fa-book-open mr-1"></i> Đang đếm ngược 30s đọc kỹ câu hỏi & phương án (Hết 30s sẽ tự mở 5s chọn đáp án)...`;
+
+            renderPlayerOptions();
+
+            timerInterval = setInterval(() => {
+                playerReadingLeft -= 1;
+                const left = Math.max(0, playerReadingLeft);
+                document.getElementById('player-timer-num').textContent = `${left}s`;
+                if (left <= 0) {
+                    clearInterval(timerInterval);
+                    timerInterval = null;
+                }
+            }, 1000);
+        }
+
+        // Giai đoạn 2: Mở cổng 5s chọn trả lời
+        if (data.type === 'OPEN_5S_WINDOW') {
+            clearTimersAndAI();
+            playerPhase = 'answering5';
+            playerLocalOpenMs = performance.now();
+            playerChosenOption = null;
+            playerReactionMs = null;
+
+            document.getElementById('player-phase-text').textContent = 'CHỌN ĐÁP ÁN';
+            document.getElementById('player-phase-text').className = 'text-[11px] font-extrabold uppercase text-rose-400';
+            document.getElementById('player-timer-num').textContent = '5s';
+
+            document.getElementById('player-tap-banner').className =
+                'px-4 py-2.5 rounded-xl bg-rose-500/20 border border-rose-500/50 text-rose-200 text-xs font-extrabold text-center';
+            document.getElementById('player-tap-banner').innerHTML =
+                `<i class="fa-solid fa-bolt mr-1"></i> CỔNG ĐÁP ÁN ĐÃ MỞ! Chạm nhanh phương án đúng trong 5 giây!`;
+
+            playTone(880, 0.16, 'triangle', 0.22);
+            renderPlayerOptions();
+
+            let secLeft = 5;
+            timerInterval = setInterval(() => {
+                secLeft -= 1;
+                const displaySec = Math.max(0, secLeft);
+                document.getElementById('player-timer-num').textContent = `${displaySec}s`;
+                if (displaySec <= 0) {
+                    clearInterval(timerInterval);
+                    timerInterval = null;
+                    if (playerChosenOption === null) {
+                        document.getElementById('player-tap-banner').className =
+                            'px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-slate-300 text-xs font-bold text-center';
+                        document.getElementById('player-tap-banner').innerHTML =
+                            `<i class="fa-solid fa-clock mr-1"></i> Hết 5 giây trả lời! Đang chờ bảng xếp hạng...`;
+                    }
+                    renderPlayerOptions();
+                }
+            }, 1000);
+        }
+
+        // Hiển thị Bảng xếp hạng sau câu hỏi
+        if (data.type === 'SHOW_LEADERBOARD') {
+            clearTimersAndAI();
+            playerPhase = 'leaderboard';
+            if (data.myStats) {
+                document.getElementById('player-my-score-pill').textContent = `Đúng: ${data.myStats.correctCount}`;
+            }
+            renderLeaderboardView(data.payload, false);
+        }
+
+        // Chủ phòng quay về phòng chờ chọn đề mới
+        if (data.type === 'RETURN_LOBBY') {
+            clearTimersAndAI();
+            playerPhase = 'idle';
+            showView('view-player-lobby');
+            showToast('Chủ phòng đã quay về phòng chờ chọn bộ đề mới!', 'info');
+        }
+    }
+
+    function renderPlayerOptions() {
+        const container = document.getElementById('player-options-container');
+        if (!container || !playerCurrentQ) return;
+        const letters = ['A', 'B', 'C', 'D'];
+        const canTap = playerPhase === 'answering5' && playerChosenOption === null;
+
+        container.innerHTML = playerCurrentQ.options.map((opt, idx) => {
+            // Giữ trạng thái trung tính, không phát sáng hay đổi màu nổi bật khi thí sinh bấm chọn
+            const btnClass = canTap
+                ? 'bg-slate-900/95 hover:bg-slate-800 border-slate-700 text-white cursor-pointer'
+                : 'bg-slate-900/80 border-slate-800 text-slate-300 cursor-default';
+
+            return `
+                <button onclick="submitPlayerAnswer(${idx})" ${canTap ? '' : 'disabled'} class="option-btn w-full p-4 rounded-2xl border-2 text-left flex items-center gap-3.5 ${btnClass}">
+                    <span class="w-10 h-10 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center font-black text-base text-slate-200 shrink-0">${letters[idx]}</span>
+                    <span class="text-sm sm:text-base font-bold leading-snug">${opt}</span>
+                </button>
+            `;
+        }).join('');
+    }
+
+    function submitPlayerAnswer(optionIdx) {
+        if (playerPhase !== 'answering5' || playerChosenOption !== null) return;
+        playerChosenOption = optionIdx;
+        playerReactionMs = Math.max(50, Math.round(performance.now() - playerLocalOpenMs));
+
+        const letters = ['A', 'B', 'C', 'D'];
+        document.getElementById('player-tap-banner').className =
+            'px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 text-xs font-bold text-center';
+        document.getElementById('player-tap-banner').innerHTML =
+            `<i class="fa-solid fa-lock mr-1 text-slate-400"></i> Đã ghi nhận lựa chọn phương án <strong>${letters[optionIdx]}</strong>! Đang chờ kết quả...`;
+
+        renderPlayerOptions();
+
+        if (playerConn && playerConn.open) {
+            playerConn.send({
+                type: 'SUBMIT_ANSWER',
+                playerId: myPlayerId,
+                optionIndex: optionIdx,
+                reactionMs: playerReactionMs
+            });
+        }
+    }
+
+    /**
+     * ============================================================================
+     * PHẦN 10: LUỒNG THI ĐẤU CHỦ PHÒNG (30S ĐỌC ĐỀ -> TỰ CHUYỂN 5S TRẢ LỜI)
+     * ============================================================================
+     */
+    let timerInterval = null;
+    let aiTimeouts = [];
+
+    function clearTimersAndAI() {
+        if (timerInterval) {
+            clearInterval(timerInterval);
+            timerInterval = null;
+        }
+        aiTimeouts.forEach(t => clearTimeout(t));
+        aiTimeouts = [];
+    }
+
+    function startMatchAsHost() {
+        const players = Object.values(matchState.players);
+        if (players.length === 0) {
+            showToast('Phòng chưa có thí sinh nào! Hãy mời thí sinh vào phòng hoặc chọn "Chơi thử 1 máy".', 'warning');
+            return;
+        }
+
+        // Đặt lại thành tích trận mới
+        players.forEach(p => {
+            p.correctCount = 0;
+            p.totalReactionMs = 0;
+            p.lastAnswer = null;
+            p.lastReactionMs = null;
+            p.lastIsCorrect = false;
+        });
+
+        matchState.deckIndex = selectedDeckIndex;
+        prepareQuestionForHost(0);
+    }
+
     function prepareQuestionForHost(qIdx) {
         clearTimersAndAI();
         matchState.questionIndex = qIdx;
         matchState.phase = 'mcReading';
-        matchState.readingTimeLeft = 45;
+        matchState.readingTimeLeft = 30;
 
         Object.values(matchState.players).forEach(p => {
             p.lastAnswer = null;
-            p.lastCorrect = false;
             p.lastReactionMs = null;
+            p.lastIsCorrect = false;
         });
 
-        const deck = twentyDecks[matchState.deckIndex];
+        const deck = twentyDecks[matchState.deckIndex] || [];
         const q = deck[qIdx];
-        const grpMeta = GROUP_METADATA[q.group] || GROUP_METADATA['A'];
-        const letters = ['A', 'B', 'C', 'D'];
+        if (!q) return;
 
         showView('view-host-game');
 
-        document.getElementById('host-deck-badge').textContent = `ĐỀ ${String(matchState.deckIndex + 1).padStart(2, '0')}`;
-        document.getElementById('host-q-index').textContent = `${qIdx + 1}`;
-        const grpBadge = document.getElementById('host-q-group-badge');
-        grpBadge.textContent = grpMeta.shortName;
-        grpBadge.className = `px-2.5 py-1 rounded-lg border text-xs font-bold ${grpMeta.badgeClass}`;
+        const deckNumStr = String(matchState.deckIndex + 1).padStart(2, '0');
+        document.getElementById('host-deck-badge').textContent = `ĐỀ ${deckNumStr}`;
+        document.getElementById('host-q-index').textContent = qIdx + 1;
+
+        const meta = GROUP_METADATA[q.group] || GROUP_METADATA.A;
+        const gBadge = document.getElementById('host-q-group-badge');
+        gBadge.textContent = meta.shortName;
+        gBadge.className = `px-2.5 py-1 rounded-lg border text-xs font-bold ${meta.badgeClass}`;
 
         document.getElementById('host-phase-label').textContent = 'Sẵn Sàng';
         document.getElementById('host-timer-value').textContent = 'CHỜ BẮT ĐẦU';
@@ -3362,21 +3782,22 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
         document.getElementById('host-mc-read-bar').classList.remove('hidden');
         document.getElementById('host-reading45-bar').classList.add('hidden');
         document.getElementById('host-status-hint').innerHTML =
-            `<i class="fa-solid fa-circle-info mr-1"></i> Ấn nút <strong>Bắt đầu</strong> để đếm ngược 45s đọc câu hỏi, sau đó tự động chuyển 5s trả lời.`;
+            `<i class="fa-solid fa-circle-info mr-1"></i> Ấn nút <strong>Bắt đầu</strong> để đếm ngược 30s đọc câu hỏi, sau đó tự động chuyển 5s trả lời.`;
 
         document.getElementById('host-q-text').textContent = q.question;
+        const letters = ['A', 'B', 'C', 'D'];
         document.getElementById('host-options-grid').innerHTML = q.options.map((opt, idx) => `
-            <div class="p-4 sm:p-5 rounded-2xl bg-slate-950/90 border-2 border-slate-800 flex items-center gap-3.5">
-                <span class="w-9 h-9 rounded-xl bg-slate-800 text-cyan-300 font-black flex items-center justify-center shrink-0">${letters[idx]}</span>
-                <span class="text-sm sm:text-base font-bold text-slate-100">${escapeHtml(opt)}</span>
+            <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-700 flex items-center gap-3.5">
+                <span class="w-9 h-9 rounded-xl bg-slate-800 border border-slate-600 flex items-center justify-center font-black text-sm text-cyan-300 shrink-0">${letters[idx]}</span>
+                <span class="text-sm sm:text-base font-bold text-slate-100 leading-snug">${opt}</span>
             </div>
         `).join('');
 
         updateHostAnsweredCounter();
 
-        // Gửi câu hỏi xuống màn hình thí sinh (chưa mở cổng 5s)
+        // Gửi câu hỏi xuống toàn bộ thí sinh (không gửi đáp án đúng)
         broadcastToPlayers({
-            type: 'QUESTION_SHOW',
+            type: 'PREPARE_QUESTION',
             qIndex: qIdx,
             question: {
                 group: q.group,
@@ -3386,27 +3807,23 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
         });
     }
 
-    /**
-     * Bước 2: Chủ phòng ấn Bắt đầu -> Chạy đồng hồ 45 giây đếm ngược đọc câu hỏi (`reading45`)
-     * Hết 45 giây sẽ TỰ ĐỘNG chuyển sang 5 giây chọn trả lời (`answering5`).
-     */
     function hostTriggerQuestionStart() {
         if (matchState.phase !== 'mcReading') return;
         clearTimersAndAI();
 
         matchState.phase = 'reading45';
-        matchState.readingTimeLeft = 45;
+        matchState.readingTimeLeft = 30;
 
         document.getElementById('host-mc-read-bar').classList.add('hidden');
         document.getElementById('host-reading45-bar').classList.remove('hidden');
         document.getElementById('host-phase-label').textContent = 'Đọc Câu Hỏi';
-        document.getElementById('host-timer-value').textContent = '45s';
+        document.getElementById('host-timer-value').textContent = '30s';
         document.getElementById('host-timer-value').className = 'text-xl sm:text-2xl font-black font-mono-num text-cyan-300';
         document.getElementById('host-status-hint').innerHTML =
-            `<i class="fa-solid fa-book-open mr-1 text-cyan-400"></i> Đang đếm ngược <strong>45 giây đọc câu hỏi</strong> (Cổng trả lời chưa mở)...`;
+            `<i class="fa-solid fa-book-open mr-1 text-cyan-400"></i> Đang đếm ngược <strong>30 giây đọc câu hỏi</strong> (Cổng trả lời chưa mở)...`;
 
         playTone(520, 0.15, 'sine', 0.16);
-        broadcastToPlayers({ type: 'START_READING_45', seconds: 45 });
+        broadcastToPlayers({ type: 'START_READING_45', seconds: 30 });
 
         timerInterval = setInterval(() => {
             matchState.readingTimeLeft -= 1;
@@ -3420,7 +3837,7 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
             if (left <= 0) {
                 clearInterval(timerInterval);
                 timerInterval = null;
-                // Hết 45s -> TỰ ĐỘNG CHUYỂN THÀNH 5S CHỌN TRẢ LỜI
+                // Hết 30s -> TỰ ĐỘNG CHUYỂN THÀNH 5S CHỌN TRẢ LỜI
                 hostStart5sAnswerWindow();
             }
         }, 1000);
@@ -3432,72 +3849,81 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
         hostStart5sAnswerWindow();
     }
 
-    /**
-     * Bước 3: Tự động mở cổng 5 giây chọn trả lời (`answering5`)
-     */
     function hostStart5sAnswerWindow() {
-        clearTimersAndAI();
         matchState.phase = 'answering5';
-        matchState.answerWindowStartMs = Date.now();
+        matchState.answerWindowStartMs = performance.now();
 
         document.getElementById('host-mc-read-bar').classList.add('hidden');
         document.getElementById('host-reading45-bar').classList.add('hidden');
-        document.getElementById('host-phase-label').textContent = 'Chọn Đáp Án';
-        document.getElementById('host-timer-value').textContent = '5.0s';
-        document.getElementById('host-timer-value').className = 'text-2xl sm:text-3xl font-black font-mono-num text-rose-400 animate-countdown';
+        document.getElementById('host-phase-label').textContent = 'Chọn Trả Lời';
+        document.getElementById('host-timer-value').textContent = '5s';
+        document.getElementById('host-timer-value').className = 'text-xl sm:text-2xl font-black font-mono-num text-rose-400 animate-countdown';
         document.getElementById('host-status-hint').innerHTML =
-            `<i class="fa-solid fa-bolt mr-1 text-amber-400"></i> <strong>ĐÃ MỞ CỔNG 5 GIÂY!</strong> Thí sinh chạm chọn đáp án ngay!`;
+            `<i class="fa-solid fa-bolt mr-1 text-rose-400"></i> <strong>CỔNG ĐÁP ÁN ĐANG MỞ!</strong> Thí sinh có 5 giây để chọn đáp án!`;
 
-        playTone(980, 0.22, 'triangle', 0.22);
-        broadcastToPlayers({ type: 'OPEN_5S_WINDOW', durationMs: 5000 });
+        playTone(880, 0.18, 'triangle', 0.24);
+        broadcastToPlayers({ type: 'OPEN_5S_WINDOW' });
 
-        // Nếu ở chế độ chơi thử 4 AI, lập lịch cho các Bot AI trả lời ngẫu nhiên trong khoảng 0.8s - 4.3s
+        // Giả lập 4 AI trả lời nếu ở chế độ chơi thử
         if (isSimMode) {
-            const currentQ = twentyDecks[matchState.deckIndex][matchState.questionIndex];
-            Object.values(matchState.players).forEach(p => {
-                if (!p.isBot) return;
-                const delay = 800 + Math.floor(Math.random() * 3400);
-                const t = setTimeout(() => {
-                    if (matchState.phase !== 'answering5' || p.lastAnswer !== null) return;
-                    const isSmart = Math.random() < 0.72;
-                    const chosen = isSmart ? currentQ.answer : Math.floor(Math.random() * 4);
-                    p.lastAnswer = chosen;
-                    p.lastCorrect = chosen === currentQ.answer;
-                    p.lastReactionMs = delay;
-                    if (p.lastCorrect) {
-                        p.correctCount += 1;
-                        p.totalReactionMs += delay;
-                    }
-                    updateHostAnsweredCounter();
-                    checkAllPlayersAnswered();
-                }, delay);
-                aiTimeouts.push(t);
-            });
+            scheduleAIAnswers();
         }
 
-        // Đếm ngược chi tiết 5.0s -> 0.0s mỗi 100ms
+        let secLeft = 5;
         timerInterval = setInterval(() => {
-            const elapsed = Date.now() - matchState.answerWindowStartMs;
-            const remaining = Math.max(0, 5000 - elapsed);
-            document.getElementById('host-timer-value').textContent = `${(remaining / 1000).toFixed(1)}s`;
+            secLeft -= 1;
+            const displaySec = Math.max(0, secLeft);
+            document.getElementById('host-timer-value').textContent = `${displaySec}s`;
 
-            if (remaining <= 0) {
+            if (displaySec > 0) {
+                playTone(740, 0.07, 'sine', 0.12);
+            } else {
                 clearInterval(timerInterval);
                 timerInterval = null;
                 finishCurrentQuestion();
             }
-        }, 100);
+        }, 1000);
+    }
+
+    function scheduleAIAnswers() {
+        const deck = twentyDecks[matchState.deckIndex] || [];
+        const q = deck[matchState.questionIndex];
+        if (!q) return;
+
+        Object.values(matchState.players).forEach(p => {
+            if (!p.isAI) return;
+            const delayMs = 700 + Math.floor(Math.random() * 3400);
+            const t = setTimeout(() => {
+                if (matchState.phase !== 'answering5' || p.lastAnswer !== null) return;
+                const willBeCorrect = Math.random() < 0.72;
+                let chosen = q.answer;
+                if (!willBeCorrect) {
+                    const wrongPool = [0, 1, 2, 3].filter(i => i !== q.answer);
+                    chosen = wrongPool[Math.floor(Math.random() * wrongPool.length)];
+                }
+                p.lastAnswer = chosen;
+                p.lastReactionMs = delayMs;
+                p.lastIsCorrect = chosen === q.answer;
+                if (p.lastIsCorrect) {
+                    p.correctCount += 1;
+                    p.totalReactionMs += delayMs;
+                }
+                updateHostAnsweredCounter();
+                checkIfAllPlayersAnswered();
+            }, delayMs);
+            aiTimeouts.push(t);
+        });
     }
 
     function updateHostAnsweredCounter() {
-        const list = Object.values(matchState.players);
-        const answered = list.filter(p => p.lastAnswer !== null).length;
-        document.getElementById('host-answered-counter').textContent = `${answered} / ${list.length}`;
+        const players = Object.values(matchState.players);
+        const answered = players.filter(p => p.lastAnswer !== null).length;
+        document.getElementById('host-answered-counter').textContent = `${answered} / ${players.length}`;
     }
 
-    function checkAllPlayersAnswered() {
-        const list = Object.values(matchState.players);
-        if (list.length > 0 && list.every(p => p.lastAnswer !== null)) {
+    function checkIfAllPlayersAnswered() {
+        const players = Object.values(matchState.players);
+        if (players.length > 0 && players.every(p => p.lastAnswer !== null)) {
             setTimeout(() => {
                 if (matchState.phase === 'answering5') {
                     finishCurrentQuestion();
@@ -3506,129 +3932,141 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
         }
     }
 
-    /**
-     * Bước 4: Chốt câu hỏi hiện tại -> Tính hạng -> Hiển thị Bảng xếp hạng
-     */
     function finishCurrentQuestion() {
+        if (matchState.phase === 'leaderboard') return;
         clearTimersAndAI();
         matchState.phase = 'leaderboard';
-        playTone(600, 0.2, 'sine', 0.16);
 
-        const deck = twentyDecks[matchState.deckIndex];
+        const deck = twentyDecks[matchState.deckIndex] || [];
         const q = deck[matchState.questionIndex];
         const letters = ['A', 'B', 'C', 'D'];
-        const correctText = `${letters[q.answer]}. ${q.options[q.answer]}`;
+        const isFinal = matchState.questionIndex >= deck.length - 1;
 
-        // Sắp xếp bảng xếp hạng: ưu tiên số câu đúng nhiều hơn; bằng câu đúng thì tổng thời gian phản xạ ít hơn
+        // Sắp xếp thứ hạng: Ưu tiên số câu đúng nhiều hơn -> Tổng thời gian phản xạ (ms) thấp hơn
         const sortedPlayers = Object.values(matchState.players).sort((a, b) => {
             if (b.correctCount !== a.correctCount) return b.correctCount - a.correctCount;
             return a.totalReactionMs - b.totalReactionMs;
         });
 
-        const isFinal = matchState.questionIndex >= deck.length - 1;
-
-        renderLeaderboardScreen({
+        const payload = {
             qIndex: matchState.questionIndex,
-            totalQ: deck.length,
-            correctText,
-            sortedPlayers,
+            totalQuestions: deck.length,
             isFinal,
-            isHost: true
+            correctOptionText: `${letters[q.answer]}. ${q.options[q.answer]}`,
+            ranking: sortedPlayers.map(p => ({
+                id: p.id,
+                name: p.name,
+                correctCount: p.correctCount,
+                totalReactionMs: p.totalReactionMs,
+                lastAnswer: p.lastAnswer,
+                lastIsCorrect: p.lastIsCorrect,
+                lastReactionMs: p.lastReactionMs
+            }))
+        };
+
+        // Gửi bảng xếp hạng cho từng thí sinh kèm thành tích riêng
+        Object.entries(hostConnections).forEach(([pId, conn]) => {
+            if (conn && conn.open) {
+                const st = matchState.players[pId];
+                conn.send({
+                    type: 'SHOW_LEADERBOARD',
+                    payload,
+                    myStats: st ? { correctCount: st.correctCount } : null
+                });
+            }
         });
 
-        broadcastToPlayers({
-            type: 'SHOW_LEADERBOARD',
-            qIndex: matchState.questionIndex,
-            totalQ: deck.length,
-            correctText,
-            sortedPlayers,
-            isFinal
-        });
+        playTone(660, 0.18, 'sine', 0.18);
+        renderLeaderboardView(payload, true);
     }
 
-    function renderLeaderboardScreen({ qIndex, totalQ, correctText, sortedPlayers, isFinal, isHost }) {
+    function renderLeaderboardView(payload, isHostView) {
         showView('view-leaderboard');
 
-        document.getElementById('lb-subtitle').textContent = isFinal
-            ? `TỔNG KẾT CHUNG CUỘC (${totalQ} CÂU HỎI)`
-            : `Kết Quả Sau Câu ${qIndex + 1} / ${totalQ}`;
-        document.getElementById('lb-main-title').textContent = isFinal
-            ? 'VINH DANH BẢNG VÀNG CHUNG CUỘC'
+        document.getElementById('lb-subtitle').textContent = payload.isFinal
+            ? `Tổng Kết Chung Cuộc (${payload.totalQuestions}/${payload.totalQuestions} Câu)`
+            : `Kết Quả Sau Câu ${payload.qIndex + 1} / ${payload.totalQuestions}`;
+
+        document.getElementById('lb-main-title').textContent = payload.isFinal
+            ? 'VINH DANH BẢNG XẾP HẠNG CHUNG CUỘC'
             : 'BẢNG XẾP HẠNG CẬP NHẬT';
-        document.getElementById('lb-correct-answer-box').textContent = `Đáp án đúng: ${correctText}`;
 
-        // Bục vinh danh Top 3 khi kết thúc câu 10
-        const podiumEl = document.getElementById('lb-podium-container');
-        if (isFinal && sortedPlayers.length > 0) {
-            podiumEl.classList.remove('hidden');
-            const p1 = sortedPlayers[0];
-            const p2 = sortedPlayers[1];
-            const p3 = sortedPlayers[2];
-            podiumEl.innerHTML = `
-                <div class="bg-slate-800/90 border border-slate-500/40 rounded-2xl p-3 text-center h-28 flex flex-col justify-end">
-                    <div class="text-xs font-black text-slate-300 truncate">${p2 ? escapeHtml(p2.name) : '-'}</div>
-                    <div class="text-lg font-black text-slate-200 mt-1">HẠNG 2</div>
-                    <div class="text-[11px] text-cyan-300 font-mono-num">${p2 ? `${p2.correctCount} câu` : ''}</div>
-                </div>
-                <div class="bg-gradient-to-t from-amber-600/30 to-amber-500/20 border-2 border-amber-400 rounded-2xl p-3 text-center h-36 flex flex-col justify-end shadow-lg shadow-amber-500/20">
-                    <i class="fa-solid fa-crown text-amber-400 text-xl mb-1"></i>
-                    <div class="text-xs sm:text-sm font-black text-white truncate">${escapeHtml(p1.name)}</div>
-                    <div class="text-xl font-black text-amber-300">QUÁN QUÂN</div>
-                    <div class="text-[11px] text-emerald-300 font-mono-num">${p1.correctCount} câu • ${(p1.totalReactionMs / 1000).toFixed(2)}s</div>
-                </div>
-                <div class="bg-amber-950/60 border border-amber-700/40 rounded-2xl p-3 text-center h-24 flex flex-col justify-end">
-                    <div class="text-xs font-black text-amber-200 truncate">${p3 ? escapeHtml(p3.name) : '-'}</div>
-                    <div class="text-base font-black text-amber-400 mt-1">HẠNG 3</div>
-                    <div class="text-[11px] text-cyan-300 font-mono-num">${p3 ? `${p3.correctCount} câu` : ''}</div>
-                </div>
-            `;
-        } else {
-            podiumEl.classList.add('hidden');
-        }
+        document.getElementById('lb-correct-answer-box').textContent =
+            `Đáp án đúng: ${payload.correctOptionText}`;
 
-        // Danh sách chi tiết thứ hạng
-        const rowsEl = document.getElementById('lb-rows-container');
-        rowsEl.innerHTML = sortedPlayers.map((p, idx) => {
+        const letters = ['A', 'B', 'C', 'D'];
+        const rowsContainer = document.getElementById('lb-rows-container');
+        rowsContainer.innerHTML = payload.ranking.map((p, idx) => {
             const rank = idx + 1;
-            const isMe = !isHost && p.id === myPlayerId;
-            let lastBadge = `<span class="text-xs text-slate-500">Chưa chọn</span>`;
-            if (p.lastAnswer !== null) {
-                lastBadge = p.lastCorrect
-                    ? `<span class="px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 text-xs font-bold font-mono-num">+1 (${(p.lastReactionMs / 1000).toFixed(2)}s)</span>`
-                    : `<span class="px-2 py-0.5 rounded-md bg-rose-500/20 text-rose-300 text-xs font-bold">Sai</span>`;
+            let rankBadge = `<span class="font-mono-num font-bold text-slate-400">#${rank}</span>`;
+            if (rank === 1) rankBadge = `<span class="px-2 py-0.5 rounded-lg bg-amber-500/20 text-amber-300 font-black">🥇 1</span>`;
+            else if (rank === 2) rankBadge = `<span class="px-2 py-0.5 rounded-lg bg-slate-400/20 text-slate-200 font-black">🥈 2</span>`;
+            else if (rank === 3) rankBadge = `<span class="px-2 py-0.5 rounded-lg bg-orange-600/20 text-orange-300 font-black">🥉 3</span>`;
+
+            let lastStatus = `<span class="text-slate-500">Không chọn</span>`;
+            if (p.lastAnswer !== null && p.lastAnswer !== undefined) {
+                const secStr = p.lastReactionMs ? ` (${(p.lastReactionMs / 1000).toFixed(2)}s)` : '';
+                lastStatus = p.lastIsCorrect
+                    ? `<span class="text-emerald-400 font-bold"><i class="fa-solid fa-check mr-1"></i>${letters[p.lastAnswer]}${secStr}</span>`
+                    : `<span class="text-rose-400 font-bold"><i class="fa-solid fa-xmark mr-1"></i>${letters[p.lastAnswer]}${secStr}</span>`;
             }
 
+            const totalSec = (p.totalReactionMs / 1000).toFixed(2);
             return `
-                <div class="grid grid-cols-12 items-center px-4 py-3 ${isMe ? 'bg-cyan-500/15' : ''}">
-                    <div class="col-span-2 text-center font-black font-mono-num ${rank === 1 ? 'text-amber-400 text-base' : 'text-slate-300 text-sm'}">
-                        #${rank}
-                    </div>
-                    <div class="col-span-5 font-bold text-xs sm:text-sm text-white truncate pr-2">
-                        ${escapeHtml(p.name)} ${isMe ? '<span class="text-cyan-400 text-[11px]">(Bạn)</span>' : ''}
-                    </div>
-                    <div class="col-span-2 text-center">
-                        ${lastBadge}
-                    </div>
+                <div class="grid grid-cols-12 items-center px-4 py-3 text-xs sm:text-sm ${rank === 1 ? 'bg-amber-500/5' : ''}">
+                    <div class="col-span-2 text-center">${rankBadge}</div>
+                    <div class="col-span-5 font-bold text-white truncate pr-2">${p.name}</div>
+                    <div class="col-span-2 text-center text-xs">${lastStatus}</div>
                     <div class="col-span-3 text-right font-mono-num">
-                        <div class="text-xs sm:text-sm font-black text-emerald-400">${p.correctCount}/${totalQ} câu</div>
-                        <div class="text-[10px] text-slate-400">Tổng: ${(p.totalReactionMs / 1000).toFixed(2)}s</div>
+                        <span class="font-black text-emerald-400">${p.correctCount} đúng</span>
+                        <span class="block text-[10px] text-slate-400">${totalSec}s</span>
                     </div>
                 </div>
             `;
         }).join('');
 
+        // Bục vinh danh Top 3 khi kết thúc câu 10
+        const podium = document.getElementById('lb-podium-container');
+        if (payload.isFinal && payload.ranking.length > 0) {
+            podium.classList.remove('hidden');
+            const top1 = payload.ranking[0];
+            const top2 = payload.ranking[1];
+            const top3 = payload.ranking[2];
+
+            podium.innerHTML = `
+                <div class="text-center space-y-1.5">
+                    <div class="text-xs font-bold text-slate-300 truncate px-1">${top2 ? top2.name : '-'}</div>
+                    <div class="h-20 rounded-t-2xl bg-gradient-to-t from-slate-700 to-slate-500 flex flex-col items-center justify-center p-2 border-t-2 border-slate-300">
+                        <span class="text-lg font-black text-white">🥈 Hạng 2</span>
+                        <span class="text-[11px] font-mono-num text-slate-200">${top2 ? top2.correctCount + ' đúng' : ''}</span>
+                    </div>
+                </div>
+                <div class="text-center space-y-1.5">
+                    <div class="text-xs font-black text-amber-300 truncate px-1">${top1 ? top1.name : '-'}</div>
+                    <div class="h-28 rounded-t-2xl bg-gradient-to-t from-amber-600 to-yellow-400 flex flex-col items-center justify-center p-2 border-t-2 border-yellow-200 shadow-lg shadow-amber-500/30">
+                        <span class="text-xl font-black text-slate-950">🥇 Hạng 1</span>
+                        <span class="text-xs font-mono-num font-bold text-slate-900">${top1 ? top1.correctCount + ' đúng' : ''}</span>
+                    </div>
+                </div>
+                <div class="text-center space-y-1.5">
+                    <div class="text-xs font-bold text-orange-300 truncate px-1">${top3 ? top3.name : '-'}</div>
+                    <div class="h-16 rounded-t-2xl bg-gradient-to-t from-orange-800 to-orange-600 flex flex-col items-center justify-center p-2 border-t-2 border-orange-300">
+                        <span class="text-base font-black text-white">🥉 Hạng 3</span>
+                        <span class="text-[11px] font-mono-num text-orange-100">${top3 ? top3.correctCount + ' đúng' : ''}</span>
+                    </div>
+                </div>
+            `;
+        } else {
+            podium.classList.add('hidden');
+        }
+
         const hostControls = document.getElementById('lb-host-controls');
         const playerWaitNote = document.getElementById('lb-player-wait-note');
-        if (isHost) {
+        if (isHostView) {
             hostControls.classList.remove('hidden');
             playerWaitNote.classList.add('hidden');
-            if (isFinal) {
-                document.getElementById('btn-next-question').classList.add('hidden');
-                document.getElementById('btn-restart-lobby').classList.remove('hidden');
-            } else {
-                document.getElementById('btn-next-question').classList.remove('hidden');
-                document.getElementById('btn-restart-lobby').classList.add('hidden');
-            }
+            document.getElementById('btn-next-question').classList.toggle('hidden', payload.isFinal);
+            document.getElementById('btn-restart-lobby').classList.toggle('hidden', !payload.isFinal);
         } else {
             hostControls.classList.add('hidden');
             playerWaitNote.classList.remove('hidden');
@@ -3636,8 +4074,9 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
     }
 
     function hostPrepareNextQuestion() {
+        const deck = twentyDecks[matchState.deckIndex] || [];
         const nextIdx = matchState.questionIndex + 1;
-        if (nextIdx < twentyDecks[matchState.deckIndex].length) {
+        if (nextIdx < deck.length) {
             prepareQuestionForHost(nextIdx);
         }
     }
@@ -3645,284 +4084,29 @@ D. Giao toàn bộ trách nhiệm PCCC cho lực lượng chuyên nghiệp
     function returnHostToLobby() {
         clearTimersAndAI();
         matchState.phase = 'idle';
-        showView('view-host-lobby');
         broadcastToPlayers({ type: 'RETURN_LOBBY' });
+        showView('view-host-lobby');
     }
 
-    // ==================== LUỒNG THI ĐẤU THÍ SINH (PLAYER) ====================
-    function joinAsPlayer() {
-        const code = document.getElementById('input-join-code').value.trim().toUpperCase();
-        const name = document.getElementById('input-player-name').value.trim();
-
-        if (!code || code.length < 4) {
-            showToast('Vui lòng nhập đầy đủ mã phòng 4 chữ số!', 'error');
-            return;
-        }
-        if (!name) {
-            showToast('Vui lòng nhập họ tên hoặc tên đơn vị của bạn!', 'error');
-            return;
-        }
-
-        const btn = document.getElementById('btn-join-room-submit');
-        btn.disabled = true;
-        btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Đang kết nối phòng ${code}...`;
-
-        appRole = 'player';
-        roomCode = code;
-        myPlayerName = name;
-
-        try {
-            peer = new Peer({ debug: 1 });
-            peer.on('open', (id) => {
-                myPlayerId = id;
-                const conn = peer.connect(`pccc-arena-${roomCode}`, { reliable: true });
-                playerConn = conn;
-
-                conn.on('open', () => {
-                    conn.send({ type: 'JOIN', name: myPlayerName });
-                });
-
-                conn.on('data', (data) => handlePlayerReceiveData(data));
-
-                conn.on('close', () => {
-                    showToast('Kết nối tới Chủ phòng đã đóng!', 'warn');
-                    btn.disabled = false;
-                    btn.innerHTML = `<i class="fa-solid fa-right-to-bracket"></i> Vào Phòng Thi Ngay`;
-                });
-            });
-
-            peer.on('error', () => {
-                btn.disabled = false;
-                btn.innerHTML = `<i class="fa-solid fa-right-to-bracket"></i> Vào Phòng Thi Ngay`;
-                showToast(`Không tìm thấy phòng ${roomCode}. Kiểm tra lại mã phòng!`, 'error');
-            });
-        } catch (e) {
-            btn.disabled = false;
-            btn.innerHTML = `<i class="fa-solid fa-right-to-bracket"></i> Vào Phòng Thi Ngay`;
-            showToast('Lỗi khởi tạo kết nối trên thiết bị.', 'error');
-        }
-    }
-
-    function handlePlayerReceiveData(data) {
-        if (!data || !data.type) return;
-
-        if (data.type === 'JOIN_ACK') {
-            const btn = document.getElementById('btn-join-room-submit');
-            btn.disabled = false;
-            btn.innerHTML = `<i class="fa-solid fa-right-to-bracket"></i> Vào Phòng Thi Ngay`;
-
-            document.getElementById('player-room-badge').textContent = roomCode;
-            document.getElementById('player-welcome-name').textContent = `Xin chào, ${myPlayerName}!`;
-            showView('view-player-lobby');
-            showToast('Đã vào phòng thi thành công!', 'success');
-        }
-
-        if (data.type === 'RETURN_LOBBY') {
-            clearTimersAndAI();
-            showView('view-player-lobby');
-        }
-
-        // Đồng bộ vòng quay chọn đề trực tiếp cho thí sinh xem
-        if (data.type === 'WHEEL_OPEN') {
-            showView('view-player-wheel');
-            drawWheelOnCanvas('player-wheel-canvas', data.angle || 0);
-            document.getElementById('player-wheel-status').textContent = 'Chủ phòng đang chuẩn bị quay chọn bộ đề...';
-        }
-        if (data.type === 'WHEEL_SPIN_START') {
-            showView('view-player-wheel');
-            const targetIndex = data.targetIndex;
-            const sliceArc = (Math.PI * 2) / 20;
-            const targetAngle = -Math.PI / 2 - (targetIndex + 0.5) * sliceArc;
-            const startAngle = wheelAngle;
-            const delta = Math.PI * 2 * 7 + ((targetAngle - startAngle) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
-            const duration = data.duration || 4200;
-            const startTime = performance.now();
-            document.getElementById('player-wheel-status').innerHTML =
-                `<i class="fa-solid fa-spinner fa-spin mr-1"></i> Vòng quay đang quay chọn bộ đề...`;
-
-            function animPlayerWheel(now) {
-                const t = Math.min(1, (now - startTime) / duration);
-                const easeOut = 1 - Math.pow(1 - t, 4);
-                wheelAngle = startAngle + delta * easeOut;
-                drawWheelOnCanvas('player-wheel-canvas', wheelAngle);
-                if (t < 1) requestAnimationFrame(animPlayerWheel);
-            }
-            requestAnimationFrame(animPlayerWheel);
-        }
-        if (data.type === 'WHEEL_SPIN_END') {
-            const numStr = String(data.targetIndex + 1).padStart(2, '0');
-            document.getElementById('player-wheel-status').innerHTML =
-                `<span class="text-emerald-400"><i class="fa-solid fa-check-circle mr-1"></i> Đã chọn BỘ ĐỀ SỐ ${numStr}!</span>`;
-        }
-        if (data.type === 'WHEEL_CLOSE') {
-            showView('view-player-lobby');
-        }
-
-        // Hiển thị câu hỏi mới (trạng thái chờ Chủ phòng bấm Bắt đầu)
-        if (data.type === 'QUESTION_SHOW') {
-            clearTimersAndAI();
-            playerCurrentQ = data.question;
-            playerPhase = 'mcReading';
-            playerChosenOption = null;
-            playerReactionMs = null;
-
-            const grpMeta = GROUP_METADATA[playerCurrentQ.group] || GROUP_METADATA['A'];
-            showView('view-player-game');
-            document.getElementById('player-q-index').textContent = `${data.qIndex + 1}`;
-            const pGrp = document.getElementById('player-q-group-badge');
-            pGrp.textContent = grpMeta.shortName;
-            pGrp.className = `px-2 py-0.5 rounded-md border text-[11px] font-bold ${grpMeta.badgeClass}`;
-
-            document.getElementById('player-phase-text').textContent = 'CHỜ BẮT ĐẦU';
-            document.getElementById('player-phase-text').className = 'text-[11px] font-extrabold uppercase text-amber-400';
-            document.getElementById('player-timer-num').textContent = '--';
-
-            document.getElementById('player-q-text').textContent = playerCurrentQ.question;
-            document.getElementById('player-tap-banner').className =
-                'px-4 py-2.5 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-200 text-xs font-bold text-center';
-            document.getElementById('player-tap-banner').innerHTML =
-                `<i class="fa-solid fa-hourglass-start mr-1"></i> Chờ Chủ phòng ấn Bắt đầu để đếm ngược 45s đọc câu hỏi...`;
-
-            renderPlayerOptions();
-        }
-
-        // Giai đoạn 1: Đếm ngược 45s đọc câu hỏi
-        if (data.type === 'START_READING_45') {
-            clearTimersAndAI();
-            playerPhase = 'reading45';
-            playerReadingLeft = data.seconds || 45;
-
-            document.getElementById('player-phase-text').textContent = 'ĐỌC CÂU HỎI';
-            document.getElementById('player-phase-text').className = 'text-[11px] font-extrabold uppercase text-cyan-400';
-            document.getElementById('player-timer-num').textContent = `${playerReadingLeft}s`;
-
-            document.getElementById('player-tap-banner').className =
-                'px-4 py-2.5 rounded-xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-200 text-xs font-bold text-center';
-            document.getElementById('player-tap-banner').innerHTML =
-                `<i class="fa-solid fa-book-open mr-1"></i> Đang đếm ngược 45s đọc kỹ câu hỏi & phương án (Hết 45s sẽ tự mở 5s chọn đáp án)...`;
-
-            renderPlayerOptions();
-
-            timerInterval = setInterval(() => {
-                playerReadingLeft = Math.max(0, playerReadingLeft - 1);
-                document.getElementById('player-timer-num').textContent = `${playerReadingLeft}s`;
-                if (playerReadingLeft <= 0) {
-                    clearInterval(timerInterval);
-                    timerInterval = null;
-                }
-            }, 1000);
-        }
-
-        // Giai đoạn 2: Tự động mở cổng 5 giây chọn trả lời
-        if (data.type === 'OPEN_5S_WINDOW') {
-            clearTimersAndAI();
-            playerPhase = 'answering5';
-            playerLocalOpenMs = Date.now();
-            playTone(980, 0.2, 'triangle', 0.22);
-
-            document.getElementById('player-phase-text').textContent = 'CHỌN ĐÁP ÁN';
-            document.getElementById('player-phase-text').className = 'text-[11px] font-extrabold uppercase text-rose-400';
-            document.getElementById('player-timer-num').textContent = '5.0s';
-
-            document.getElementById('player-tap-banner').className =
-                'px-4 py-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400 text-emerald-200 text-xs font-black text-center animate-pulse';
-            document.getElementById('player-tap-banner').innerHTML =
-                `<i class="fa-solid fa-bolt mr-1"></i> CỔNG TRẢ LỜI ĐÃ MỞ (5 GIÂY)! CHẠM CHỌN ĐÁP ÁN NGAY!`;
-
-            renderPlayerOptions();
-
-            timerInterval = setInterval(() => {
-                const elapsed = Date.now() - playerLocalOpenMs;
-                const rem = Math.max(0, 5000 - elapsed);
-                document.getElementById('player-timer-num').textContent = `${(rem / 1000).toFixed(1)}s`;
-                if (rem <= 0) {
-                    clearInterval(timerInterval);
-                    timerInterval = null;
-                }
-            }, 100);
-        }
-
-        if (data.type === 'SHOW_LEADERBOARD') {
-            clearTimersAndAI();
-            playerPhase = 'leaderboard';
-            const me = (data.sortedPlayers || []).find(p => p.id === myPlayerId);
-            if (me) {
-                document.getElementById('player-my-score-pill').textContent = `Đúng: ${me.correctCount}`;
-            }
-            renderLeaderboardScreen({
-                qIndex: data.qIndex,
-                totalQ: data.totalQ,
-                correctText: data.correctText,
-                sortedPlayers: data.sortedPlayers || [],
-                isFinal: data.isFinal,
-                isHost: false
-            });
-        }
-    }
-
-    function renderPlayerOptions() {
-        const container = document.getElementById('player-options-container');
-        if (!playerCurrentQ) return;
-        const letters = ['A', 'B', 'C', 'D'];
-        const canTap = playerPhase === 'answering5' && playerChosenOption === null;
-
-        container.innerHTML = playerCurrentQ.options.map((opt, idx) => {
-            const isChosen = playerChosenOption === idx;
-            let cls = 'bg-slate-950/90 border-slate-800 text-slate-300 opacity-70 cursor-not-allowed';
-
-            if (canTap) {
-                cls = 'bg-slate-900 hover:bg-slate-800 active:bg-cyan-950 border-cyan-500/50 text-white cursor-pointer shadow-lg';
-            } else if (isChosen) {
-                cls = 'bg-emerald-500/25 border-emerald-400 text-white shadow-xl shadow-emerald-500/20';
-            }
-
-            return `
-                <button onclick="submitPlayerAnswer(${idx})" ${canTap ? '' : 'disabled'}
-                    class="option-btn w-full p-4 rounded-2xl border-2 text-left flex items-center gap-3.5 ${cls}">
-                    <span class="w-9 h-9 rounded-xl ${isChosen ? 'bg-emerald-500 text-slate-950' : 'bg-slate-800 text-cyan-300'} font-black flex items-center justify-center shrink-0">
-                        ${letters[idx]}
-                    </span>
-                    <span class="text-sm sm:text-base font-bold leading-snug">${escapeHtml(opt)}</span>
-                </button>
-            `;
-        }).join('');
-    }
-
-    function submitPlayerAnswer(optIdx) {
-        if (playerPhase !== 'answering5' || playerChosenOption !== null) return;
-        playerChosenOption = optIdx;
-        playerReactionMs = Math.min(5000, Math.max(50, Date.now() - playerLocalOpenMs));
-
-        playTone(760, 0.14, 'sine', 0.18);
-        renderPlayerOptions();
-
-        document.getElementById('player-tap-banner').className =
-            'px-4 py-2.5 rounded-xl bg-emerald-500/20 border border-emerald-500/50 text-emerald-300 text-xs font-extrabold text-center';
-        document.getElementById('player-tap-banner').innerHTML =
-            `<i class="fa-solid fa-check-circle mr-1"></i> Đã chốt đáp án trong ${(playerReactionMs / 1000).toFixed(2)}s! Chờ hết giờ xem kết quả...`;
-
-        if (playerConn && playerConn.open) {
-            playerConn.send({
-                type: 'SUBMIT_ANSWER',
-                optionIndex: optIdx
-            });
-        }
-    }
-
-    // ==================== KHỞI TẠO KHI TẢI TRANG ====================
+    /**
+     * ============================================================================
+     * PHẦN 11: KHỞI TẠO KHI TẢI TRANG
+     * ============================================================================
+     */
     window.addEventListener('DOMContentLoaded', () => {
         loadQuestionBank();
+        loadPracticeAnswers();
 
-        // Tự động điền mã phòng nếu thí sinh mở qua link quét mã QR (?room=XXXX)
-        const params = new URLSearchParams(window.location.search);
-        const roomParam = params.get('room');
-        if (roomParam) {
-            const joinInput = document.getElementById('input-join-code');
-            if (joinInput) {
-                joinInput.value = roomParam.trim().toUpperCase();
-                showToast(`Đã nhận diện mã phòng ${roomParam.toUpperCase()} từ mã QR. Nhập tên của bạn để vào thi!`, 'info');
+        // Tự động điền mã phòng nếu người dùng quét mã QR có tham số ?room=XXXX
+        try {
+            const params = new URLSearchParams(window.location.search);
+            const roomParam = params.get('room');
+            if (roomParam) {
+                const inputCode = document.getElementById('input-join-code');
+                if (inputCode) inputCode.value = roomParam.trim().toUpperCase();
+                showToast(`Đã nhận diện mã phòng ${roomParam} từ mã QR. Nhập tên của bạn để vào thi!`, 'info');
             }
-        }
+        } catch (e) {}
     });
     </script>
 </body>
